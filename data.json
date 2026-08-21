@@ -1,0 +1,4507 @@
+{
+  "10001": {
+    "name": "Avalon",
+    "x": 41,
+    "y": 2,
+    "results": {
+      "LPC": 58.6,
+      "CPC": 36,
+      "NDP": 4.9,
+      "OTHER": 0.5
+    },
+    "province": "NL"
+  },
+  "10002": {
+    "name": "Cape Spear",
+    "x": 40,
+    "y": 2,
+    "results": {
+      "LPC": 68.3,
+      "CPC": 25.8,
+      "NDP": 5.3,
+      "OTHER": 0.4,
+      "GPC": 0.3
+    },
+    "province": "NL"
+  },
+  "10003": {
+    "name": "Central Newfoundland",
+    "x": 39,
+    "y": 1,
+    "results": {
+      "CPC": 54.1,
+      "LPC": 43.5,
+      "NDP": 2.4
+    },
+    "province": "NL"
+  },
+  "10004": {
+    "name": "Labrador",
+    "x": 35,
+    "y": 1,
+    "results": {
+      "LPC": 51.5,
+      "CPC": 41.7,
+      "NDP": 6.8
+    },
+    "province": "NL"
+  },
+  "10005": {
+    "name": "Long Range Mountains",
+    "x": 39,
+    "y": 0,
+    "results": {
+      "CPC": 50.3,
+      "LPC": 42.7,
+      "NDP": 4.4,
+      "OTHER": 1.4,
+      "PPC": 1.2
+    },
+    "province": "NL"
+  },
+  "10006": {
+    "name": "St. John's East",
+    "x": 40,
+    "y": 1,
+    "results": {
+      "LPC": 62.3,
+      "CPC": 25.9,
+      "NDP": 11.2,
+      "GPC": 0.3,
+      "OTHER": 0.2
+    },
+    "province": "NL"
+  },
+  "10007": {
+    "name": "Terra Nova-The Peninsulas",
+    "x": 39,
+    "y": 2,
+    "results": {
+      "CPC": 48,
+      "LPC": 47.9,
+      "NDP": 4.1
+    },
+    "province": "NL"
+  },
+  "11001": {
+    "name": "Cardigan",
+    "x": 40,
+    "y": 4,
+    "results": {
+      "LPC": 57,
+      "CPC": 37.4,
+      "NDP": 2,
+      "OTHER": 1.6,
+      "GPC": 1.3,
+      "PPC": 0.7
+    },
+    "province": "PE"
+  },
+  "11002": {
+    "name": "Charlottetown",
+    "x": 40,
+    "y": 5,
+    "results": {
+      "LPC": 64.8,
+      "CPC": 29.1,
+      "NDP": 4.3,
+      "GPC": 1.2,
+      "PPC": 0.6
+    },
+    "province": "PE"
+  },
+  "11003": {
+    "name": "Egmont",
+    "x": 39,
+    "y": 5,
+    "results": {
+      "LPC": 51.9,
+      "CPC": 43.4,
+      "NDP": 2.4,
+      "GPC": 2.2
+    },
+    "province": "PE"
+  },
+  "11004": {
+    "name": "Malpeque",
+    "x": 39,
+    "y": 4,
+    "results": {
+      "LPC": 57.6,
+      "CPC": 36.6,
+      "GPC": 3.9,
+      "NDP": 1.4,
+      "PPC": 0.5
+    },
+    "province": "PE"
+  },
+  "12001": {
+    "name": "Acadie-Annapolis",
+    "x": 39,
+    "y": 8,
+    "results": {
+      "CPC": 47.7,
+      "LPC": 46.6,
+      "NDP": 3.7,
+      "GPC": 1.2,
+      "PPC": 0.9
+    },
+    "province": "NS"
+  },
+  "12002": {
+    "name": "Cape Breton-Canso-Antigonish",
+    "x": 41,
+    "y": 4,
+    "results": {
+      "LPC": 51.6,
+      "CPC": 43.2,
+      "NDP": 4,
+      "PPC": 0.7,
+      "OTHER": 0.5
+    },
+    "province": "NS"
+  },
+  "12003": {
+    "name": "Central Nova",
+    "x": 42,
+    "y": 5,
+    "results": {
+      "LPC": 51.9,
+      "CPC": 42.7,
+      "NDP": 3.3,
+      "GPC": 0.9,
+      "PPC": 0.7,
+      "OTHER": 0.5
+    },
+    "province": "NS"
+  },
+  "12004": {
+    "name": "Cumberland-Colchester",
+    "x": 41,
+    "y": 5,
+    "results": {
+      "LPC": 48.3,
+      "CPC": 45.8,
+      "NDP": 3.8,
+      "GPC": 1.4,
+      "PPC": 0.7
+    },
+    "province": "NS"
+  },
+  "12005": {
+    "name": "Dartmouth-Cole Harbour",
+    "x": 41,
+    "y": 6,
+    "results": {
+      "LPC": 67.7,
+      "CPC": 22.7,
+      "NDP": 7,
+      "PPC": 1.3,
+      "GPC": 1.1,
+      "OTHER": 0.2
+    },
+    "province": "NS"
+  },
+  "12006": {
+    "name": "Halifax",
+    "x": 41,
+    "y": 7,
+    "results": {
+      "LPC": 63,
+      "CPC": 19.1,
+      "NDP": 16.6,
+      "GPC": 0.8,
+      "PPC": 0.5
+    },
+    "province": "NS"
+  },
+  "12007": {
+    "name": "Halifax West",
+    "x": 40,
+    "y": 7,
+    "results": {
+      "LPC": 65.6,
+      "CPC": 27.2,
+      "NDP": 5.6,
+      "GPC": 0.9,
+      "PPC": 0.7
+    },
+    "province": "NS"
+  },
+  "12008": {
+    "name": "Kings-Hants",
+    "x": 39,
+    "y": 7,
+    "results": {
+      "LPC": 60.6,
+      "CPC": 33.4,
+      "NDP": 3.6,
+      "GPC": 1.4,
+      "PPC": 1
+    },
+    "province": "NS"
+  },
+  "12009": {
+    "name": "Sackville-Bedford-Preston",
+    "x": 40,
+    "y": 6,
+    "results": {
+      "LPC": 62,
+      "CPC": 32.4,
+      "NDP": 4,
+      "GPC": 0.9,
+      "PPC": 0.7
+    },
+    "province": "NS"
+  },
+  "12010": {
+    "name": "South Shore-St. Margarets",
+    "x": 40,
+    "y": 8,
+    "results": {
+      "LPC": 54.9,
+      "CPC": 41.1,
+      "GPC": 1.6,
+      "PPC": 1.4,
+      "OTHER": 1
+    },
+    "province": "NS"
+  },
+  "12011": {
+    "name": "Sydney-Glace Bay",
+    "x": 42,
+    "y": 4,
+    "results": {
+      "LPC": 54.6,
+      "CPC": 38.1,
+      "NDP": 3.8,
+      "OTHER": 0.2,
+      "PPC": 1.2
+    },
+    "province": "NS"
+  },
+  "13001": {
+    "name": "Acadie-Bathurst",
+    "x": 37,
+    "y": 5,
+    "results": {
+      "LPC": 67.5,
+      "CPC": 26,
+      "NDP": 4.4,
+      "PPC": 2.2
+    },
+    "province": "NB"
+  },
+  "13002": {
+    "name": "Beauséjour",
+    "x": 39,
+    "y": 6,
+    "results": {
+      "LPC": 60.6,
+      "CPC": 33.3,
+      "NDP": 2.4,
+      "GPC": 2.2,
+      "PPC": 0.8,
+      "OTHER": 0.7
+    },
+    "province": "NB"
+  },
+  "13003": {
+    "name": "Fredericton-Oromocto",
+    "x": 37,
+    "y": 6,
+    "results": {
+      "LPC": 61.3,
+      "CPC": 32.3,
+      "GPC": 3.1,
+      "NDP": 1.8,
+      "OTHER": 0.1,
+      "PPC": 0.4
+    },
+    "province": "NB"
+  },
+  "13004": {
+    "name": "Fundy Royal",
+    "x": 38,
+    "y": 7,
+    "results": {
+      "CPC": 53.4,
+      "LPC": 40.1,
+      "NDP": 3.2,
+      "GPC": 2,
+      "PPC": 1.3
+    },
+    "province": "NB"
+  },
+  "13005": {
+    "name": "Madawaska-Restigouche",
+    "x": 36,
+    "y": 5,
+    "results": {
+      "LPC": 55.2,
+      "CPC": 39.6,
+      "NDP": 3,
+      "PPC": 2.2
+    },
+    "province": "NB"
+  },
+  "13006": {
+    "name": "Miramichi-Grand Lake",
+    "x": 38,
+    "y": 5,
+    "results": {
+      "CPC": 48.2,
+      "LPC": 47.1,
+      "NDP": 2.5,
+      "GPC": 2.2
+    },
+    "province": "NB"
+  },
+  "13007": {
+    "name": "Moncton-Dieppe",
+    "x": 38,
+    "y": 6,
+    "results": {
+      "LPC": 63,
+      "CPC": 31.2,
+      "NDP": 3.7,
+      "GPC": 2.1
+    },
+    "province": "NB"
+  },
+  "13008": {
+    "name": "Saint John-Kennebecasis",
+    "x": 37,
+    "y": 7,
+    "results": {
+      "LPC": 58.1,
+      "CPC": 37.3,
+      "NDP": 2.7,
+      "GPC": 1.6,
+      "OTHER": 0.2
+    },
+    "province": "NB"
+  },
+  "13009": {
+    "name": "Saint John-St. Croix",
+    "x": 36,
+    "y": 7,
+    "results": {
+      "CPC": 53.1,
+      "LPC": 41.5,
+      "NDP": 3.3,
+      "GPC": 1.6,
+      "OTHER": 0.6
+    },
+    "province": "NB"
+  },
+  "13010": {
+    "name": "Tobique-Mactaquac",
+    "x": 36,
+    "y": 6,
+    "results": {
+      "CPC": 58.8,
+      "LPC": 35.9,
+      "NDP": 2,
+      "GPC": 2,
+      "PPC": 1.3
+    },
+    "province": "NB"
+  },
+  "24001": {
+    "name": "Abitibi-Baie-James-Nunavik-Eeyou",
+    "x": 26,
+    "y": 4,
+    "results": {
+      "LPC": 41.2,
+      "BQ": 34,
+      "CPC": 22.4,
+      "NDP": 2.5
+    },
+    "province": "QC"
+  },
+  "24002": {
+    "name": "Abitibi-Témiscamingue",
+    "x": 25,
+    "y": 5,
+    "results": {
+      "BQ": 49.4,
+      "LPC": 27,
+      "CPC": 19.7,
+      "NDP": 3,
+      "OTHER": 0.9
+    },
+    "province": "QC"
+  },
+  "24003": {
+    "name": "Ahuntsic-Cartierville",
+    "x": 29,
+    "y": 6,
+    "results": {
+      "LPC": 61,
+      "BQ": 16.9,
+      "CPC": 15,
+      "NDP": 6.6,
+      "OTHER": 0.5
+    },
+    "province": "QC"
+  },
+  "24004": {
+    "name": "Alfred-Pellan",
+    "x": 28,
+    "y": 5,
+    "results": {
+      "LPC": 54.6,
+      "CPC": 21,
+      "BQ": 20.3,
+      "NDP": 3.4,
+      "PPC": 0.7
+    },
+    "province": "QC"
+  },
+  "24005": {
+    "name": "Argenteuil-La Petite-Nation",
+    "x": 26,
+    "y": 8,
+    "results": {
+      "LPC": 47.5,
+      "CPC": 24.8,
+      "BQ": 22.8,
+      "NDP": 2.5,
+      "GPC": 1.4,
+      "PPC": 1
+    },
+    "province": "QC"
+  },
+  "24006": {
+    "name": "Beauce",
+    "x": 35,
+    "y": 5,
+    "results": {
+      "CPC": 59.7,
+      "LPC": 19.1,
+      "BQ": 13.6,
+      "PPC": 5.8,
+      "NDP": 1.7
+    },
+    "province": "QC"
+  },
+  "24007": {
+    "name": "Beauharnois-Salaberry-Soulanges-Huntingdon",
+    "x": 27,
+    "y": 10,
+    "results": {
+      "BQ": 43.9,
+      "LPC": 32.1,
+      "CPC": 19.4,
+      "NDP": 2.4,
+      "GPC": 1.2,
+      "PPC": 1
+    },
+    "province": "QC"
+  },
+  "24008": {
+    "name": "Beauport-Limoilou",
+    "x": 34,
+    "y": 4,
+    "results": {
+      "LPC": 35.6,
+      "CPC": 30.1,
+      "BQ": 28.6,
+      "NDP": 3.4,
+      "GPC": 1.5,
+      "PPC": 0.6,
+      "OTHER": 0.2
+    },
+    "province": "QC"
+  },
+  "24009": {
+    "name": "Bécancour-Nicolet-Saurel-Alnôbak",
+    "x": 32,
+    "y": 5,
+    "results": {
+      "BQ": 47,
+      "LPC": 27.3,
+      "CPC": 21.6,
+      "NDP": 2,
+      "GPC": 1.4,
+      "PPC": 0.8
+    },
+    "province": "QC"
+  },
+  "24010": {
+    "name": "Bellechasse-Les Etchemins-Lévis",
+    "x": 35,
+    "y": 4,
+    "results": {
+      "CPC": 49.1,
+      "LPC": 28.5,
+      "BQ": 18.7,
+      "NDP": 2.5,
+      "PPC": 1.2
+    },
+    "province": "QC"
+  },
+  "24011": {
+    "name": "Beloeil-Chambly",
+    "x": 33,
+    "y": 7,
+    "results": {
+      "BQ": 48.3,
+      "LPC": 34,
+      "CPC": 13.5,
+      "NDP": 3.5,
+      "PPC": 0.7
+    },
+    "province": "QC"
+  },
+  "24012": {
+    "name": "Berthier-Maskinongé",
+    "x": 29,
+    "y": 3,
+    "results": {
+      "BQ": 35,
+      "LPC": 24.3,
+      "NDP": 21.7,
+      "CPC": 17.2,
+      "PPC": 0.9,
+      "GPC": 0.9
+    },
+    "province": "QC"
+  },
+  "24013": {
+    "name": "Bourassa",
+    "x": 29,
+    "y": 5,
+    "results": {
+      "LPC": 58.6,
+      "BQ": 17.1,
+      "CPC": 16.3,
+      "NDP": 5.9,
+      "PPC": 1.2,
+      "OTHER": 0.4
+    },
+    "province": "QC"
+  },
+  "24014": {
+    "name": "Brome-Missisquoi",
+    "x": 31,
+    "y": 10,
+    "results": {
+      "LPC": 48.3,
+      "BQ": 28,
+      "CPC": 19.1,
+      "NDP": 2.2,
+      "GPC": 1.6,
+      "PPC": 0.8
+    },
+    "province": "QC"
+  },
+  "24015": {
+    "name": "Brossard-Saint-Lambert",
+    "x": 31,
+    "y": 9,
+    "results": {
+      "LPC": 62.2,
+      "CPC": 18.9,
+      "BQ": 13.3,
+      "NDP": 3.5,
+      "GPC": 1.5,
+      "PPC": 0.6
+    },
+    "province": "QC"
+  },
+  "24016": {
+    "name": "Charlesbourg-Haute-Saint-Charles",
+    "x": 34,
+    "y": 3,
+    "results": {
+      "CPC": 42.4,
+      "LPC": 34.6,
+      "BQ": 18.9,
+      "NDP": 2.7,
+      "PPC": 0.8,
+      "OTHER": 0.5
+    },
+    "province": "QC"
+  },
+  "24017": {
+    "name": "Châteauguay-Les Jardins-de-Napierville",
+    "x": 28,
+    "y": 10,
+    "results": {
+      "LPC": 45.2,
+      "BQ": 29.1,
+      "CPC": 21.7,
+      "NDP": 2.2,
+      "GPC": 1.2,
+      "PPC": 0.7
+    },
+    "province": "QC"
+  },
+  "24018": {
+    "name": "Chicoutimi-Le Fjord",
+    "x": 34,
+    "y": 2,
+    "results": {
+      "CPC": 34.1,
+      "BQ": 31.2,
+      "LPC": 31.1,
+      "NDP": 1.9,
+      "GPC": 0.9,
+      "PPC": 0.7
+    },
+    "province": "QC"
+  },
+  "24019": {
+    "name": "Compton-Stanstead",
+    "x": 32,
+    "y": 10,
+    "results": {
+      "LPC": 45.6,
+      "BQ": 26.4,
+      "CPC": 21.8,
+      "NDP": 3.2,
+      "GPC": 1.8,
+      "PPC": 1.2
+    },
+    "province": "QC"
+  },
+  "24020": {
+    "name": "Côte-du-Sud-Rivière-du-Loup-Kataskomiq-Témiscouata",
+    "x": 36,
+    "y": 4,
+    "results": {
+      "CPC": 45.8,
+      "LPC": 30.3,
+      "BQ": 20,
+      "NDP": 1.7,
+      "GPC": 1.1,
+      "PPC": 0.7,
+      "OTHER": 0.3
+    },
+    "province": "QC"
+  },
+  "24021": {
+    "name": "Côte-Nord-Kawawachikamach-Nitassinan",
+    "x": 35,
+    "y": 2,
+    "results": {
+      "BQ": 43.7,
+      "LPC": 27.4,
+      "CPC": 25.2,
+      "NDP": 1.7,
+      "OTHER": 0.5
+    },
+    "province": "QC"
+  },
+  "24022": {
+    "name": "Dorval-Lachine-LaSalle",
+    "x": 29,
+    "y": 9,
+    "results": {
+      "LPC": 59.4,
+      "CPC": 20.7,
+      "BQ": 12.6,
+      "NDP": 4.2,
+      "GPC": 1.6,
+      "PPC": 0.9,
+      "OTHER": 0.1
+    },
+    "province": "QC"
+  },
+  "24023": {
+    "name": "Drummond",
+    "x": 34,
+    "y": 6,
+    "results": {
+      "BQ": 42.8,
+      "LPC": 28.4,
+      "CPC": 22.7,
+      "NDP": 4.6,
+      "PPC": 1.4
+    },
+    "province": "QC"
+  },
+  "24024": {
+    "name": "Gaspésie-Les Îles-de-la-Madeleine-Listuguj",
+    "x": 36,
+    "y": 3,
+    "results": {
+      "BQ": 45.8,
+      "LPC": 38.3,
+      "CPC": 12.4,
+      "NDP": 1.8,
+      "OTHER": 1,
+      "PPC": 0.8
+    },
+    "province": "QC"
+  },
+  "24025": {
+    "name": "Gatineau",
+    "x": 25,
+    "y": 7,
+    "results": {
+      "LPC": 60.5,
+      "CPC": 19.1,
+      "BQ": 16.3,
+      "NDP": 2.8,
+      "PPC": 0.9,
+      "OTHER": 0.3
+    },
+    "province": "QC"
+  },
+  "24026": {
+    "name": "Hochelaga-Rosemont-Est",
+    "x": 31,
+    "y": 5,
+    "results": {
+      "LPC": 46.1,
+      "BQ": 27.2,
+      "NDP": 13,
+      "CPC": 10.6,
+      "GPC": 2.6,
+      "OTHER": 0.5
+    },
+    "province": "QC"
+  },
+  "24027": {
+    "name": "Honoré-Mercier",
+    "x": 30,
+    "y": 4,
+    "results": {
+      "LPC": 60.2,
+      "CPC": 21.5,
+      "BQ": 12.9,
+      "NDP": 3.6,
+      "GPC": 1.1,
+      "PPC": 0.7
+    },
+    "province": "QC"
+  },
+  "24028": {
+    "name": "Hull-Aylmer",
+    "x": 25,
+    "y": 8,
+    "results": {
+      "LPC": 62.1,
+      "CPC": 16.9,
+      "BQ": 12.1,
+      "NDP": 5.5,
+      "GPC": 2.2,
+      "PPC": 0.7,
+      "OTHER": 0.4
+    },
+    "province": "QC"
+  },
+  "24029": {
+    "name": "Joliette-Manawan",
+    "x": 28,
+    "y": 3,
+    "results": {
+      "BQ": 49.3,
+      "LPC": 31.3,
+      "CPC": 15.2,
+      "NDP": 2.5,
+      "GPC": 1.8
+    },
+    "province": "QC"
+  },
+  "24030": {
+    "name": "Jonquière",
+    "x": 33,
+    "y": 2,
+    "results": {
+      "BQ": 40,
+      "CPC": 30.2,
+      "LPC": 26,
+      "NDP": 1.8,
+      "PPC": 1,
+      "GPC": 0.9
+    },
+    "province": "QC"
+  },
+  "24031": {
+    "name": "La Pointe-de-l'Île",
+    "x": 31,
+    "y": 4,
+    "results": {
+      "BQ": 43.1,
+      "LPC": 37.7,
+      "CPC": 12.7,
+      "NDP": 4.3,
+      "GPC": 1.8,
+      "OTHER": 0.3
+    },
+    "province": "QC"
+  },
+  "24032": {
+    "name": "La Prairie-Atateken",
+    "x": 29,
+    "y": 10,
+    "results": {
+      "LPC": 44.1,
+      "BQ": 34.8,
+      "CPC": 17.2,
+      "NDP": 2.4,
+      "GPC": 1,
+      "PPC": 0.5
+    },
+    "province": "QC"
+  },
+  "24033": {
+    "name": "Lac-Saint-Jean",
+    "x": 32,
+    "y": 2,
+    "results": {
+      "BQ": 46.2,
+      "LPC": 26.3,
+      "CPC": 24.7,
+      "NDP": 1.7,
+      "PPC": 1.1
+    },
+    "province": "QC"
+  },
+  "24034": {
+    "name": "Lac-Saint-Louis",
+    "x": 28,
+    "y": 9,
+    "results": {
+      "LPC": 67.6,
+      "CPC": 23.7,
+      "BQ": 3.6,
+      "NDP": 2.9,
+      "GPC": 1.4,
+      "PPC": 0.7
+    },
+    "province": "QC"
+  },
+  "24035": {
+    "name": "LaSalle-Émard-Verdun",
+    "x": 30,
+    "y": 9,
+    "results": {
+      "LPC": 50.9,
+      "BQ": 21.3,
+      "CPC": 13.8,
+      "NDP": 10.4,
+      "GPC": 2.4,
+      "PPC": 0.5,
+      "OTHER": 0.1
+    },
+    "province": "QC"
+  },
+  "24036": {
+    "name": "Laurentides-Labelle",
+    "x": 26,
+    "y": 6,
+    "results": {
+      "BQ": 44.6,
+      "LPC": 34.9,
+      "CPC": 14.9,
+      "NDP": 2.5,
+      "GPC": 1.6,
+      "PPC": 1.4
+    },
+    "province": "QC"
+  },
+  "24037": {
+    "name": "Laurier-Sainte-Marie",
+    "x": 31,
+    "y": 7,
+    "results": {
+      "LPC": 52.1,
+      "NDP": 18.8,
+      "BQ": 15.4,
+      "CPC": 9.2,
+      "GPC": 2.8,
+      "OTHER": 0.1,
+      "PPC": 0.5
+    },
+    "province": "QC"
+  },
+  "24038": {
+    "name": "Laval-Les Îles",
+    "x": 28,
+    "y": 7,
+    "results": {
+      "LPC": 49.7,
+      "CPC": 32.2,
+      "BQ": 14.6,
+      "NDP": 3.4
+    },
+    "province": "QC"
+  },
+  "24039": {
+    "name": "Les Pays-d'en-Haut",
+    "x": 26,
+    "y": 5,
+    "results": {
+      "LPC": 41,
+      "BQ": 36.1,
+      "CPC": 18,
+      "NDP": 2.3,
+      "GPC": 1.6,
+      "PPC": 1
+    },
+    "province": "QC"
+  },
+  "24040": {
+    "name": "Lévis-Lotbinière",
+    "x": 33,
+    "y": 5,
+    "results": {
+      "CPC": 47.7,
+      "LPC": 29.4,
+      "BQ": 19.5,
+      "NDP": 2.3,
+      "PPC": 1
+    },
+    "province": "QC"
+  },
+  "24041": {
+    "name": "Longueuil-Charles-LeMoyne",
+    "x": 32,
+    "y": 9,
+    "results": {
+      "LPC": 49.4,
+      "BQ": 26.7,
+      "CPC": 16.8,
+      "NDP": 5.6,
+      "PPC": 0.8,
+      "OTHER": 0.8
+    },
+    "province": "QC"
+  },
+  "24042": {
+    "name": "Longueuil-Saint-Hubert",
+    "x": 32,
+    "y": 8,
+    "results": {
+      "LPC": 41,
+      "BQ": 39.7,
+      "CPC": 14.3,
+      "NDP": 5
+    },
+    "province": "QC"
+  },
+  "24043": {
+    "name": "Louis-Hébert",
+    "x": 32,
+    "y": 4,
+    "results": {
+      "LPC": 55.4,
+      "BQ": 21.3,
+      "CPC": 20.1,
+      "NDP": 2.5,
+      "PPC": 0.5
+    },
+    "province": "QC"
+  },
+  "24044": {
+    "name": "Louis-Saint-Laurent-Akiawenhrahk",
+    "x": 33,
+    "y": 3,
+    "results": {
+      "CPC": 44.9,
+      "LPC": 33,
+      "BQ": 18.9,
+      "NDP": 2.4,
+      "PPC": 0.8
+    },
+    "province": "QC"
+  },
+  "24045": {
+    "name": "Marc-Aurèle-Fortin",
+    "x": 27,
+    "y": 6,
+    "results": {
+      "LPC": 52,
+      "BQ": 23.6,
+      "CPC": 20.7,
+      "NDP": 3.7
+    },
+    "province": "QC"
+  },
+  "24046": {
+    "name": "Mégantic-L'Érable-Lotbinière",
+    "x": 34,
+    "y": 5,
+    "results": {
+      "CPC": 58.8,
+      "LPC": 21.5,
+      "BQ": 16.4,
+      "NDP": 1.8,
+      "PPC": 1.2,
+      "OTHER": 0.3
+    },
+    "province": "QC"
+  },
+  "24047": {
+    "name": "Mirabel",
+    "x": 27,
+    "y": 8,
+    "results": {
+      "BQ": 39.9,
+      "LPC": 33.4,
+      "CPC": 22.3,
+      "NDP": 2.4,
+      "GPC": 1.4,
+      "PPC": 0.7
+    },
+    "province": "QC"
+  },
+  "24048": {
+    "name": "Mont-Royal",
+    "x": 29,
+    "y": 8,
+    "results": {
+      "LPC": 51.1,
+      "CPC": 40.5,
+      "NDP": 4.7,
+      "BQ": 3.3,
+      "OTHER": 0.4
+    },
+    "province": "QC"
+  },
+  "24049": {
+    "name": "Mont-Saint-Bruno-L'Acadie",
+    "x": 32,
+    "y": 7,
+    "results": {
+      "LPC": 47.1,
+      "BQ": 35.1,
+      "CPC": 13.7,
+      "NDP": 2.3,
+      "GPC": 1.2,
+      "PPC": 0.6
+    },
+    "province": "QC"
+  },
+  "24050": {
+    "name": "Montcalm",
+    "x": 28,
+    "y": 4,
+    "results": {
+      "BQ": 46.6,
+      "LPC": 26.9,
+      "CPC": 23.2,
+      "NDP": 3.2
+    },
+    "province": "QC"
+  },
+  "24051": {
+    "name": "Montmorency-Charlevoix",
+    "x": 35,
+    "y": 3,
+    "results": {
+      "CPC": 34.5,
+      "BQ": 33.6,
+      "LPC": 28.8,
+      "NDP": 1.5,
+      "GPC": 1,
+      "PPC": 0.6
+    },
+    "province": "QC"
+  },
+  "24052": {
+    "name": "Notre-Dame-de-Grâce-Westmount",
+    "x": 30,
+    "y": 8,
+    "results": {
+      "LPC": 64,
+      "CPC": 19.7,
+      "NDP": 7.4,
+      "BQ": 5,
+      "GPC": 2.5,
+      "OTHER": 0.2,
+      "PPC": 0.5
+    },
+    "province": "QC"
+  },
+  "24053": {
+    "name": "Outremont",
+    "x": 30,
+    "y": 7,
+    "results": {
+      "LPC": 55.2,
+      "CPC": 12.5,
+      "BQ": 12,
+      "NDP": 10.7,
+      "GPC": 9.6
+    },
+    "province": "QC"
+  },
+  "24054": {
+    "name": "Papineau",
+    "x": 30,
+    "y": 6,
+    "results": {
+      "LPC": 53,
+      "BQ": 16.6,
+      "NDP": 16.3,
+      "CPC": 10.6,
+      "OTHER": 0.4,
+      "PPC": 1
+    },
+    "province": "QC"
+  },
+  "24055": {
+    "name": "Pierre-Boucher-Les Patriotes-Verchères",
+    "x": 32,
+    "y": 6,
+    "results": {
+      "BQ": 46.1,
+      "LPC": 38.8,
+      "CPC": 11.8,
+      "NDP": 2.5,
+      "PPC": 0.8
+    },
+    "province": "QC"
+  },
+  "24056": {
+    "name": "Pierrefonds-Dollard",
+    "x": 28,
+    "y": 8,
+    "results": {
+      "LPC": 60.1,
+      "CPC": 30.5,
+      "BQ": 5.4,
+      "NDP": 2.8,
+      "PPC": 0.6,
+      "OTHER": 0.1
+    },
+    "province": "QC"
+  },
+  "24057": {
+    "name": "Pontiac-Kitigan Zibi",
+    "x": 25,
+    "y": 6,
+    "results": {
+      "LPC": 54.6,
+      "CPC": 27.6,
+      "BQ": 10.3,
+      "NDP": 5.1,
+      "GPC": 1.3,
+      "PPC": 1.1
+    },
+    "province": "QC"
+  },
+  "24058": {
+    "name": "Portneuf-Jacques-Cartier",
+    "x": 32,
+    "y": 3,
+    "results": {
+      "CPC": 49.6,
+      "LPC": 29,
+      "BQ": 17.9,
+      "NDP": 1.6,
+      "GPC": 1.1,
+      "PPC": 0.8
+    },
+    "province": "QC"
+  },
+  "24059": {
+    "name": "Québec-Centre",
+    "x": 33,
+    "y": 4,
+    "results": {
+      "LPC": 49.5,
+      "BQ": 35.9,
+      "NDP": 7.8,
+      "PPC": 5,
+      "OTHER": 1.8
+    },
+    "province": "QC"
+  },
+  "24060": {
+    "name": "Repentigny",
+    "x": 29,
+    "y": 4,
+    "results": {
+      "BQ": 42.2,
+      "LPC": 38.8,
+      "CPC": 15.2,
+      "NDP": 2.7,
+      "PPC": 0.6,
+      "OTHER": 0.5
+    },
+    "province": "QC"
+  },
+  "24061": {
+    "name": "Richmond-Arthabaska",
+    "x": 35,
+    "y": 6,
+    "results": {
+      "CPC": 35.5,
+      "LPC": 33,
+      "BQ": 27.3,
+      "NDP": 2,
+      "PPC": 1.1,
+      "OTHER": 0.4
+    },
+    "province": "QC"
+  },
+  "24062": {
+    "name": "Rimouski-La Matapédia",
+    "x": 37,
+    "y": 4,
+    "results": {
+      "BQ": 46.2,
+      "LPC": 35.5,
+      "CPC": 13.6,
+      "NDP": 1.8,
+      "OTHER": 0.2,
+      "PPC": 0.6
+    },
+    "province": "QC"
+  },
+  "24063": {
+    "name": "Rivière-des-Mille-Îles",
+    "x": 27,
+    "y": 7,
+    "results": {
+      "LPC": 45.6,
+      "BQ": 32.8,
+      "CPC": 17.4,
+      "NDP": 2.1,
+      "GPC": 1.2,
+      "PPC": 0.5,
+      "OTHER": 0.3
+    },
+    "province": "QC"
+  },
+  "24064": {
+    "name": "Rivière-du-Nord",
+    "x": 26,
+    "y": 7,
+    "results": {
+      "BQ": 43.8,
+      "LPC": 31.6,
+      "CPC": 21,
+      "NDP": 3.5
+    },
+    "province": "QC"
+  },
+  "24065": {
+    "name": "Rosemont-La Petite-Patrie",
+    "x": 31,
+    "y": 6,
+    "results": {
+      "NDP": 41,
+      "LPC": 31.6,
+      "BQ": 18.3,
+      "CPC": 6.9,
+      "GPC": 2.3
+    },
+    "province": "QC"
+  },
+  "24066": {
+    "name": "Saint-Hyacinthe-Bagot-Acton",
+    "x": 33,
+    "y": 6,
+    "results": {
+      "BQ": 43.9,
+      "LPC": 33.6,
+      "CPC": 18,
+      "NDP": 2.4,
+      "GPC": 1.4,
+      "PPC": 0.7
+    },
+    "province": "QC"
+  },
+  "24067": {
+    "name": "Saint-Jean",
+    "x": 30,
+    "y": 10,
+    "results": {
+      "BQ": 44.3,
+      "LPC": 34.3,
+      "CPC": 16.3,
+      "NDP": 2.6,
+      "GPC": 1.5,
+      "PPC": 1
+    },
+    "province": "QC"
+  },
+  "24068": {
+    "name": "Saint-Laurent",
+    "x": 29,
+    "y": 7,
+    "results": {
+      "LPC": 58.9,
+      "CPC": 28.2,
+      "BQ": 5.7,
+      "NDP": 4.5,
+      "GPC": 1.6,
+      "PPC": 0.8,
+      "OTHER": 0.3
+    },
+    "province": "QC"
+  },
+  "24069": {
+    "name": "Saint-Léonard-Saint-Michel",
+    "x": 30,
+    "y": 5,
+    "results": {
+      "LPC": 65.3,
+      "CPC": 20.6,
+      "BQ": 7.2,
+      "NDP": 6,
+      "PPC": 0.9
+    },
+    "province": "QC"
+  },
+  "24070": {
+    "name": "Saint-Maurice-Champlain",
+    "x": 31,
+    "y": 3,
+    "results": {
+      "LPC": 50,
+      "CPC": 24.6,
+      "BQ": 21.2,
+      "NDP": 2,
+      "GPC": 1.1,
+      "PPC": 0.7,
+      "OTHER": 0.4
+    },
+    "province": "QC"
+  },
+  "24071": {
+    "name": "Shefford",
+    "x": 34,
+    "y": 7,
+    "results": {
+      "BQ": 40.1,
+      "LPC": 39.3,
+      "CPC": 17.1,
+      "NDP": 2.3,
+      "PPC": 1.2
+    },
+    "province": "QC"
+  },
+  "24072": {
+    "name": "Sherbrooke",
+    "x": 33,
+    "y": 8,
+    "results": {
+      "LPC": 51.3,
+      "BQ": 26.6,
+      "CPC": 13.1,
+      "NDP": 5.8,
+      "GPC": 2.3,
+      "PPC": 0.9
+    },
+    "province": "QC"
+  },
+  "24073": {
+    "name": "Terrebonne",
+    "x": 27,
+    "y": 4,
+    "results": {
+      "LPC": 38.7,
+      "BQ": 38.7,
+      "CPC": 18.2,
+      "NDP": 2.6,
+      "GPC": 1,
+      "PPC": 0.7
+    },
+    "province": "QC"
+  },
+  "24074": {
+    "name": "Thérèse-De Blainville",
+    "x": 27,
+    "y": 5,
+    "results": {
+      "LPC": 45.8,
+      "BQ": 32.3,
+      "CPC": 18.7,
+      "NDP": 2.5,
+      "PPC": 0.7
+    },
+    "province": "QC"
+  },
+  "24075": {
+    "name": "Trois-Rivières",
+    "x": 30,
+    "y": 3,
+    "results": {
+      "LPC": 41,
+      "BQ": 27.6,
+      "CPC": 27.2,
+      "NDP": 2.3,
+      "GPC": 0.9,
+      "PPC": 0.5,
+      "OTHER": 0.4
+    },
+    "province": "QC"
+  },
+  "24076": {
+    "name": "Vaudreuil",
+    "x": 27,
+    "y": 9,
+    "results": {
+      "LPC": 57.9,
+      "CPC": 22.8,
+      "BQ": 14.9,
+      "NDP": 2.3,
+      "GPC": 1.4,
+      "PPC": 0.7
+    },
+    "province": "QC"
+  },
+  "24077": {
+    "name": "Ville-Marie-Le Sud-Ouest-Île-des-Soeurs",
+    "x": 31,
+    "y": 8,
+    "results": {
+      "LPC": 63.7,
+      "CPC": 18.8,
+      "BQ": 9,
+      "NDP": 6,
+      "GPC": 2.1,
+      "OTHER": 0.4
+    },
+    "province": "QC"
+  },
+  "24078": {
+    "name": "Vimy",
+    "x": 28,
+    "y": 6,
+    "results": {
+      "LPC": 53.4,
+      "CPC": 24.7,
+      "BQ": 17.2,
+      "NDP": 4.7
+    },
+    "province": "QC"
+  },
+  "35001": {
+    "name": "Ajax",
+    "x": 22,
+    "y": 11,
+    "results": {
+      "LPC": 56.3,
+      "CPC": 39.1,
+      "NDP": 2.7,
+      "OTHER": 1,
+      "GPC": 0.9
+    },
+    "province": "ON"
+  },
+  "35002": {
+    "name": "Algonquin-Renfrew-Pembroke",
+    "x": 22,
+    "y": 9,
+    "results": {
+      "CPC": 55.7,
+      "LPC": 37.8,
+      "NDP": 3.7,
+      "OTHER": 0.2,
+      "GPC": 0.9
+    },
+    "province": "ON"
+  },
+  "35003": {
+    "name": "Aurora-Oak Ridges-Richmond Hill",
+    "x": 19,
+    "y": 11,
+    "results": {
+      "CPC": 54.7,
+      "LPC": 42.8,
+      "NDP": 1.3,
+      "GPC": 0.7,
+      "PPC": 0.4
+    },
+    "province": "ON"
+  },
+  "35004": {
+    "name": "Barrie South-Innisfil",
+    "x": 17,
+    "y": 10,
+    "results": {
+      "CPC": 57.8,
+      "LPC": 38,
+      "NDP": 3.2,
+      "PPC": 1
+    },
+    "province": "ON"
+  },
+  "35005": {
+    "name": "Barrie-Springwater-Oro-Medonte",
+    "x": 16,
+    "y": 10,
+    "results": {
+      "CPC": 51.7,
+      "LPC": 44.4,
+      "NDP": 2.4,
+      "GPC": 1.4,
+      "OTHER": 0.2
+    },
+    "province": "ON"
+  },
+  "35006": {
+    "name": "Bay of Quinte",
+    "x": 23,
+    "y": 13,
+    "results": {
+      "LPC": 50.4,
+      "CPC": 44.7,
+      "NDP": 3.6,
+      "GPC": 1.3
+    },
+    "province": "ON"
+  },
+  "35007": {
+    "name": "Beaches-East York",
+    "x": 19,
+    "y": 14,
+    "results": {
+      "LPC": 67.7,
+      "CPC": 23.5,
+      "NDP": 6.9,
+      "GPC": 1.3,
+      "OTHER": 0.1
+    },
+    "province": "ON"
+  },
+  "35008": {
+    "name": "Bowmanville-Oshawa North",
+    "x": 22,
+    "y": 13,
+    "results": {
+      "CPC": 49.8,
+      "LPC": 45.5,
+      "NDP": 2.9,
+      "GPC": 0.8,
+      "OTHER": 0.1
+    },
+    "province": "ON"
+  },
+  "35009": {
+    "name": "Brampton Centre",
+    "x": 14,
+    "y": 13,
+    "results": {
+      "LPC": 48.4,
+      "CPC": 46.9,
+      "NDP": 2.7,
+      "GPC": 1.2,
+      "PPC": 0.7,
+      "OTHER": 0.2
+    },
+    "province": "ON"
+  },
+  "35010": {
+    "name": "Brampton-Chinguacousy Park",
+    "x": 10,
+    "y": 18,
+    "results": {
+      "LPC": 48.8,
+      "CPC": 44.4,
+      "NDP": 2.7,
+      "PPC": 1.7,
+      "GPC": 1.2,
+      "OTHER": 0.4
+    },
+    "province": "ON"
+  },
+  "35011": {
+    "name": "Brampton East",
+    "x": 14,
+    "y": 11,
+    "results": {
+      "LPC": 48.6,
+      "CPC": 44.7,
+      "PPC": 4.7,
+      "NDP": 1.7,
+      "OTHER": 0.3
+    },
+    "province": "ON"
+  },
+  "35012": {
+    "name": "Brampton North-Caledon",
+    "x": 11,
+    "y": 17,
+    "results": {
+      "LPC": 49,
+      "CPC": 47.4,
+      "NDP": 2.2,
+      "PPC": 1.4
+    },
+    "province": "ON"
+  },
+  "35013": {
+    "name": "Brampton South",
+    "x": 13,
+    "y": 13,
+    "results": {
+      "LPC": 49.3,
+      "CPC": 47.5,
+      "NDP": 1.7,
+      "PPC": 0.8,
+      "OTHER": 0.6
+    },
+    "province": "ON"
+  },
+  "35014": {
+    "name": "Brampton West",
+    "x": 14,
+    "y": 12,
+    "results": {
+      "CPC": 49.8,
+      "LPC": 47.6,
+      "NDP": 1.7,
+      "GPC": 0.7,
+      "OTHER": 0.2
+    },
+    "province": "ON"
+  },
+  "35015": {
+    "name": "Brantford-Brant South-Six Nations",
+    "x": 11,
+    "y": 18,
+    "results": {
+      "CPC": 52.4,
+      "LPC": 41.1,
+      "NDP": 3.7,
+      "GPC": 1.7,
+      "PPC": 0.6,
+      "OTHER": 0.1
+    },
+    "province": "ON"
+  },
+  "35016": {
+    "name": "Bruce-Grey-Owen Sound",
+    "x": 14,
+    "y": 10,
+    "results": {
+      "CPC": 53,
+      "LPC": 40.1,
+      "NDP": 3.1,
+      "GPC": 2.2,
+      "OTHER": 0.8,
+      "PPC": 0.8
+    },
+    "province": "ON"
+  },
+  "35017": {
+    "name": "Burlington",
+    "x": 11,
+    "y": 16,
+    "results": {
+      "LPC": 55.8,
+      "CPC": 40.6,
+      "NDP": 2,
+      "GPC": 0.8,
+      "PPC": 0.7,
+      "OTHER": 0.1
+    },
+    "province": "ON"
+  },
+  "35018": {
+    "name": "Burlington North-Milton West",
+    "x": 11,
+    "y": 15,
+    "results": {
+      "LPC": 52.7,
+      "CPC": 44.3,
+      "NDP": 2.1,
+      "PPC": 0.9
+    },
+    "province": "ON"
+  },
+  "35019": {
+    "name": "Cambridge",
+    "x": 10,
+    "y": 17,
+    "results": {
+      "CPC": 48.6,
+      "LPC": 46.3,
+      "NDP": 3.3,
+      "GPC": 1.6,
+      "OTHER": 0.2
+    },
+    "province": "ON"
+  },
+  "35020": {
+    "name": "Carleton",
+    "x": 24,
+    "y": 11,
+    "results": {
+      "LPC": 50.9,
+      "CPC": 45.7,
+      "NDP": 1.4,
+      "GPC": 0.7,
+      "OTHER": 0
+    },
+    "province": "ON"
+  },
+  "35021": {
+    "name": "Chatham-Kent-Leamington",
+    "x": 8,
+    "y": 16,
+    "results": {
+      "CPC": 57.5,
+      "LPC": 35.9,
+      "NDP": 4.1,
+      "PPC": 1.5,
+      "GPC": 1
+    },
+    "province": "ON"
+  },
+  "35022": {
+    "name": "Davenport",
+    "x": 16,
+    "y": 14,
+    "results": {
+      "LPC": 57.8,
+      "CPC": 23.2,
+      "NDP": 17.1,
+      "GPC": 1.3,
+      "OTHER": 0.6
+    },
+    "province": "ON"
+  },
+  "35023": {
+    "name": "Don Valley North",
+    "x": 19,
+    "y": 12,
+    "results": {
+      "LPC": 53.2,
+      "CPC": 42.3,
+      "NDP": 2.5,
+      "GPC": 0.9,
+      "OTHER": 0.5,
+      "PPC": 0.5
+    },
+    "province": "ON"
+  },
+  "35024": {
+    "name": "Don Valley West",
+    "x": 18,
+    "y": 13,
+    "results": {
+      "LPC": 62.6,
+      "CPC": 33.2,
+      "NDP": 2.4,
+      "GPC": 1.1,
+      "OTHER": 0.8
+    },
+    "province": "ON"
+  },
+  "35025": {
+    "name": "Dufferin-Caledon",
+    "x": 13,
+    "y": 11,
+    "results": {
+      "CPC": 60.1,
+      "LPC": 35.2,
+      "NDP": 2,
+      "GPC": 1.3,
+      "PPC": 1.1,
+      "OTHER": 0.4
+    },
+    "province": "ON"
+  },
+  "35026": {
+    "name": "Eglinton-Lawrence",
+    "x": 17,
+    "y": 13,
+    "results": {
+      "LPC": 49.3,
+      "CPC": 47.8,
+      "NDP": 1.6,
+      "GPC": 0.7,
+      "PPC": 0.5
+    },
+    "province": "ON"
+  },
+  "35027": {
+    "name": "Elgin-St. Thomas-London South",
+    "x": 9,
+    "y": 18,
+    "results": {
+      "CPC": 50.1,
+      "LPC": 43.1,
+      "NDP": 4.8,
+      "PPC": 1.9
+    },
+    "province": "ON"
+  },
+  "35028": {
+    "name": "Essex",
+    "x": 7,
+    "y": 16,
+    "results": {
+      "CPC": 57.5,
+      "LPC": 36.7,
+      "NDP": 4.8,
+      "PPC": 1.1
+    },
+    "province": "ON"
+  },
+  "35029": {
+    "name": "Etobicoke Centre",
+    "x": 15,
+    "y": 13,
+    "results": {
+      "LPC": 53.6,
+      "CPC": 44,
+      "NDP": 2.4
+    },
+    "province": "ON"
+  },
+  "35030": {
+    "name": "Etobicoke-Lakeshore",
+    "x": 15,
+    "y": 14,
+    "results": {
+      "LPC": 57.4,
+      "CPC": 38.8,
+      "NDP": 2.5,
+      "PPC": 0.9,
+      "OTHER": 0.3
+    },
+    "province": "ON"
+  },
+  "35031": {
+    "name": "Etobicoke North",
+    "x": 15,
+    "y": 12,
+    "results": {
+      "LPC": 52.6,
+      "CPC": 41,
+      "NDP": 3.2,
+      "PPC": 2,
+      "GPC": 0.9,
+      "OTHER": 0.3
+    },
+    "province": "ON"
+  },
+  "35032": {
+    "name": "Flamborough-Glanbrook-Brant North",
+    "x": 14,
+    "y": 18,
+    "results": {
+      "CPC": 52.7,
+      "LPC": 43.2,
+      "NDP": 2.4,
+      "GPC": 0.9,
+      "PPC": 0.7
+    },
+    "province": "ON"
+  },
+  "35033": {
+    "name": "Guelph",
+    "x": 11,
+    "y": 14,
+    "results": {
+      "LPC": 54.7,
+      "CPC": 30.7,
+      "GPC": 10.2,
+      "NDP": 3.2,
+      "PPC": 0.7,
+      "OTHER": 0.1
+    },
+    "province": "ON"
+  },
+  "35034": {
+    "name": "Haldimand-Norfolk",
+    "x": 12,
+    "y": 18,
+    "results": {
+      "CPC": 57.6,
+      "LPC": 36.4,
+      "NDP": 3.4,
+      "GPC": 1,
+      "PPC": 0.9,
+      "OTHER": 0.7
+    },
+    "province": "ON"
+  },
+  "35035": {
+    "name": "Haliburton-Kawartha Lakes",
+    "x": 21,
+    "y": 10,
+    "results": {
+      "CPC": 56.6,
+      "LPC": 38.7,
+      "NDP": 3.5,
+      "PPC": 1.3
+    },
+    "province": "ON"
+  },
+  "35036": {
+    "name": "Hamilton Centre",
+    "x": 13,
+    "y": 17,
+    "results": {
+      "LPC": 37.6,
+      "CPC": 30,
+      "NDP": 29.1,
+      "GPC": 0.4,
+      "PPC": 1,
+      "OTHER": 0.2
+    },
+    "province": "ON"
+  },
+  "35037": {
+    "name": "Hamilton East-Stoney Creek",
+    "x": 14,
+    "y": 17,
+    "results": {
+      "CPC": 48.7,
+      "LPC": 46.5,
+      "NDP": 3.7,
+      "PPC": 1.1
+    },
+    "province": "ON"
+  },
+  "35038": {
+    "name": "Hamilton Mountain",
+    "x": 13,
+    "y": 18,
+    "results": {
+      "LPC": 45.6,
+      "CPC": 41.5,
+      "NDP": 11.8,
+      "PPC": 0.8,
+      "OTHER": 0.3
+    },
+    "province": "ON"
+  },
+  "35039": {
+    "name": "Hamilton West-Ancaster-Dundas",
+    "x": 12,
+    "y": 17,
+    "results": {
+      "LPC": 56.1,
+      "CPC": 36.8,
+      "NDP": 5.3,
+      "GPC": 1.2,
+      "PPC": 0.4,
+      "OTHER": 0.2
+    },
+    "province": "ON"
+  },
+  "35040": {
+    "name": "Hastings-Lennox and Addington-Tyendinaga",
+    "x": 26,
+    "y": 12,
+    "results": {
+      "CPC": 54.3,
+      "LPC": 40.4,
+      "NDP": 3.5,
+      "GPC": 1.2,
+      "PPC": 0.6
+    },
+    "province": "ON"
+  },
+  "35041": {
+    "name": "Humber River-Black Creek",
+    "x": 16,
+    "y": 12,
+    "results": {
+      "LPC": 55.6,
+      "CPC": 35.8,
+      "NDP": 6.4,
+      "PPC": 1.6,
+      "OTHER": 0.6
+    },
+    "province": "ON"
+  },
+  "35042": {
+    "name": "Huron-Bruce",
+    "x": 13,
+    "y": 12,
+    "results": {
+      "CPC": 53.2,
+      "LPC": 41.5,
+      "NDP": 3.3,
+      "GPC": 1.3,
+      "OTHER": 0.3
+    },
+    "province": "ON"
+  },
+  "35043": {
+    "name": "Kanata",
+    "x": 23,
+    "y": 11,
+    "results": {
+      "LPC": 60.8,
+      "CPC": 35.7,
+      "NDP": 2.3,
+      "GPC": 1.1,
+      "OTHER": 0.2
+    },
+    "province": "ON"
+  },
+  "35044": {
+    "name": "Kapuskasing-Timmins-Mushkegowuk",
+    "x": 17,
+    "y": 7,
+    "results": {
+      "CPC": 48.9,
+      "LPC": 39,
+      "NDP": 10.4,
+      "PPC": 1.7
+    },
+    "province": "ON"
+  },
+  "35045": {
+    "name": "Kenora-Kiiwetinoong",
+    "x": 16,
+    "y": 7,
+    "results": {
+      "CPC": 48.7,
+      "LPC": 35.2,
+      "NDP": 13.8,
+      "GPC": 1.1,
+      "PPC": 0.8,
+      "OTHER": 0.5
+    },
+    "province": "ON"
+  },
+  "35046": {
+    "name": "Kingston and the Islands",
+    "x": 24,
+    "y": 13,
+    "results": {
+      "LPC": 63.2,
+      "CPC": 30.6,
+      "NDP": 4.7,
+      "GPC": 1.4
+    },
+    "province": "ON"
+  },
+  "35047": {
+    "name": "King-Vaughan",
+    "x": 16,
+    "y": 11,
+    "results": {
+      "CPC": 61.5,
+      "LPC": 35.9,
+      "NDP": 1.1,
+      "GPC": 0.9,
+      "PPC": 0.5
+    },
+    "province": "ON"
+  },
+  "35048": {
+    "name": "Kitchener Centre",
+    "x": 10,
+    "y": 15,
+    "results": {
+      "CPC": 34.2,
+      "GPC": 33.6,
+      "LPC": 29.3,
+      "NDP": 2,
+      "PPC": 0.6,
+      "OTHER": 0.2
+    },
+    "province": "ON"
+  },
+  "35049": {
+    "name": "Kitchener-Conestoga",
+    "x": 11,
+    "y": 13,
+    "results": {
+      "LPC": 48.3,
+      "CPC": 47.5,
+      "NDP": 2.9,
+      "PPC": 1.3
+    },
+    "province": "ON"
+  },
+  "35050": {
+    "name": "Kitchener South-Hespeler",
+    "x": 10,
+    "y": 16,
+    "results": {
+      "CPC": 47.9,
+      "LPC": 46.2,
+      "NDP": 3,
+      "GPC": 2,
+      "PPC": 0.6,
+      "OTHER": 0.2
+    },
+    "province": "ON"
+  },
+  "35051": {
+    "name": "Lanark-Frontenac",
+    "x": 25,
+    "y": 11,
+    "results": {
+      "CPC": 50.4,
+      "LPC": 45.6,
+      "NDP": 2.9,
+      "GPC": 1.1
+    },
+    "province": "ON"
+  },
+  "35052": {
+    "name": "Leeds-Grenville-Thousand Islands-Rideau Lakes",
+    "x": 26,
+    "y": 11,
+    "results": {
+      "CPC": 50,
+      "LPC": 44.4,
+      "NDP": 3.5,
+      "GPC": 1.2,
+      "PPC": 0.9
+    },
+    "province": "ON"
+  },
+  "35053": {
+    "name": "London Centre",
+    "x": 9,
+    "y": 16,
+    "results": {
+      "LPC": 56.7,
+      "CPC": 31.1,
+      "NDP": 9.7,
+      "GPC": 1.5,
+      "PPC": 0.9,
+      "OTHER": 0.2
+    },
+    "province": "ON"
+  },
+  "35054": {
+    "name": "London-Fanshawe",
+    "x": 9,
+    "y": 17,
+    "results": {
+      "CPC": 40.6,
+      "LPC": 30.5,
+      "NDP": 27.6,
+      "PPC": 1.3
+    },
+    "province": "ON"
+  },
+  "35055": {
+    "name": "London West",
+    "x": 9,
+    "y": 15,
+    "results": {
+      "LPC": 56.2,
+      "CPC": 37,
+      "NDP": 5.5,
+      "GPC": 0.7,
+      "OTHER": 0.3
+    },
+    "province": "ON"
+  },
+  "35056": {
+    "name": "Markham-Stouffville",
+    "x": 21,
+    "y": 11,
+    "results": {
+      "LPC": 51.4,
+      "CPC": 45.3,
+      "NDP": 1.8,
+      "GPC": 0.7,
+      "PPC": 0.6,
+      "OTHER": 0.2
+    },
+    "province": "ON"
+  },
+  "35057": {
+    "name": "Markham-Thornhill",
+    "x": 20,
+    "y": 11,
+    "results": {
+      "LPC": 54.5,
+      "CPC": 41.6,
+      "NDP": 2,
+      "PPC": 1.5,
+      "OTHER": 0.3
+    },
+    "province": "ON"
+  },
+  "35058": {
+    "name": "Markham-Unionville",
+    "x": 20,
+    "y": 10,
+    "results": {
+      "CPC": 50.7,
+      "LPC": 47.1,
+      "NDP": 1.4,
+      "GPC": 0.9
+    },
+    "province": "ON"
+  },
+  "35059": {
+    "name": "Middlesex-London",
+    "x": 8,
+    "y": 18,
+    "results": {
+      "CPC": 51.7,
+      "LPC": 42.1,
+      "NDP": 4.1,
+      "GPC": 1,
+      "PPC": 0.8,
+      "OTHER": 0.3
+    },
+    "province": "ON"
+  },
+  "35060": {
+    "name": "Milton East-Halton Hills South",
+    "x": 13,
+    "y": 15,
+    "results": {
+      "LPC": 48.3,
+      "CPC": 48.2,
+      "NDP": 1.5,
+      "GPC": 1,
+      "PPC": 0.7,
+      "OTHER": 0.3
+    },
+    "province": "ON"
+  },
+  "35061": {
+    "name": "Mississauga Centre",
+    "x": 12,
+    "y": 15,
+    "results": {
+      "LPC": 53.9,
+      "CPC": 41.9,
+      "NDP": 2.7,
+      "PPC": 1.1,
+      "OTHER": 0.5
+    },
+    "province": "ON"
+  },
+  "35062": {
+    "name": "Mississauga East-Cooksville",
+    "x": 15,
+    "y": 15,
+    "results": {
+      "LPC": 50.2,
+      "CPC": 44.6,
+      "NDP": 2.8,
+      "PPC": 1.8,
+      "OTHER": 0.2
+    },
+    "province": "ON"
+  },
+  "35063": {
+    "name": "Mississauga-Erin Mills",
+    "x": 14,
+    "y": 15,
+    "results": {
+      "LPC": 55.7,
+      "CPC": 40,
+      "NDP": 2.2,
+      "PPC": 1.2,
+      "GPC": 0.6,
+      "OTHER": 0.3
+    },
+    "province": "ON"
+  },
+  "35064": {
+    "name": "Mississauga-Lakeshore",
+    "x": 14,
+    "y": 16,
+    "results": {
+      "LPC": 52.4,
+      "CPC": 44,
+      "NDP": 1.9,
+      "GPC": 0.9,
+      "PPC": 0.5,
+      "OTHER": 0.2
+    },
+    "province": "ON"
+  },
+  "35065": {
+    "name": "Mississauga-Malton",
+    "x": 14,
+    "y": 14,
+    "results": {
+      "LPC": 53.3,
+      "CPC": 42.2,
+      "NDP": 2.6,
+      "PPC": 2
+    },
+    "province": "ON"
+  },
+  "35066": {
+    "name": "Mississauga-Streetsville",
+    "x": 13,
+    "y": 14,
+    "results": {
+      "LPC": 51.5,
+      "CPC": 44.9,
+      "NDP": 2.3,
+      "GPC": 0.7,
+      "PPC": 0.6
+    },
+    "province": "ON"
+  },
+  "35067": {
+    "name": "Nepean",
+    "x": 23,
+    "y": 10,
+    "results": {
+      "LPC": 63.8,
+      "CPC": 33.2,
+      "NDP": 2,
+      "GPC": 0.6,
+      "PPC": 0.4
+    },
+    "province": "ON"
+  },
+  "35068": {
+    "name": "Newmarket-Aurora",
+    "x": 19,
+    "y": 10,
+    "results": {
+      "CPC": 50.6,
+      "LPC": 47,
+      "NDP": 2.4
+    },
+    "province": "ON"
+  },
+  "35069": {
+    "name": "York-South Simcoe",
+    "x": 18,
+    "y": 10,
+    "results": {
+      "CPC": 59.4,
+      "LPC": 37,
+      "NDP": 1.9,
+      "GPC": 1.1,
+      "PPC": 0.8
+    },
+    "province": "ON"
+  },
+  "35070": {
+    "name": "Niagara Falls-Niagara-on-the-Lake",
+    "x": 16,
+    "y": 17,
+    "results": {
+      "CPC": 49.1,
+      "LPC": 44.9,
+      "NDP": 3.9,
+      "GPC": 0.9,
+      "PPC": 0.8,
+      "OTHER": 0.2
+    },
+    "province": "ON"
+  },
+  "35071": {
+    "name": "Niagara South",
+    "x": 16,
+    "y": 18,
+    "results": {
+      "CPC": 47.8,
+      "LPC": 43.9,
+      "NDP": 5.6,
+      "PPC": 1.5,
+      "GPC": 0.9,
+      "OTHER": 0.3
+    },
+    "province": "ON"
+  },
+  "35072": {
+    "name": "Niagara West",
+    "x": 15,
+    "y": 18,
+    "results": {
+      "CPC": 51.7,
+      "LPC": 43.2,
+      "NDP": 3.2,
+      "OTHER": 1,
+      "PPC": 0.8
+    },
+    "province": "ON"
+  },
+  "35073": {
+    "name": "Nipissing-Timiskaming",
+    "x": 19,
+    "y": 9,
+    "results": {
+      "LPC": 47.2,
+      "CPC": 44.6,
+      "NDP": 6.1,
+      "PPC": 1.1,
+      "GPC": 1
+    },
+    "province": "ON"
+  },
+  "35074": {
+    "name": "Northumberland-Clarke",
+    "x": 24,
+    "y": 12,
+    "results": {
+      "CPC": 49,
+      "LPC": 45.9,
+      "NDP": 2.9,
+      "GPC": 0.9,
+      "PPC": 0.7,
+      "OTHER": 0.2
+    },
+    "province": "ON"
+  },
+  "35075": {
+    "name": "Oakville East",
+    "x": 13,
+    "y": 16,
+    "results": {
+      "LPC": 51.1,
+      "CPC": 44.8,
+      "NDP": 2.8,
+      "GPC": 0.6,
+      "PPC": 0.6,
+      "OTHER": 0.1
+    },
+    "province": "ON"
+  },
+  "35076": {
+    "name": "Oakville West",
+    "x": 12,
+    "y": 16,
+    "results": {
+      "LPC": 53.1,
+      "CPC": 44.4,
+      "NDP": 1.4,
+      "GPC": 0.6,
+      "PPC": 0.4,
+      "OTHER": 0.1
+    },
+    "province": "ON"
+  },
+  "35077": {
+    "name": "Orléans",
+    "x": 25,
+    "y": 10,
+    "results": {
+      "LPC": 67.4,
+      "CPC": 28,
+      "NDP": 2.6,
+      "GPC": 0.8,
+      "PPC": 0.4,
+      "OTHER": 0.1
+    },
+    "province": "ON"
+  },
+  "35078": {
+    "name": "Oshawa",
+    "x": 21,
+    "y": 13,
+    "results": {
+      "CPC": 48.2,
+      "LPC": 43,
+      "NDP": 7.7,
+      "GPC": 1.2
+    },
+    "province": "ON"
+  },
+  "35079": {
+    "name": "Ottawa Centre",
+    "x": 24,
+    "y": 9,
+    "results": {
+      "LPC": 62.7,
+      "NDP": 19.6,
+      "CPC": 15.6,
+      "GPC": 1.1,
+      "OTHER": 0.1
+    },
+    "province": "ON"
+  },
+  "35080": {
+    "name": "Ottawa South",
+    "x": 24,
+    "y": 10,
+    "results": {
+      "LPC": 65.2,
+      "CPC": 27.1,
+      "NDP": 6,
+      "GPC": 1,
+      "OTHER": 0.1
+    },
+    "province": "ON"
+  },
+  "35081": {
+    "name": "Ottawa-Vanier-Gloucester",
+    "x": 25,
+    "y": 9,
+    "results": {
+      "LPC": 67.4,
+      "CPC": 21.5,
+      "NDP": 7.6,
+      "GPC": 2,
+      "PPC": 0.5,
+      "OTHER": 0.3
+    },
+    "province": "ON"
+  },
+  "35082": {
+    "name": "Ottawa West-Nepean",
+    "x": 23,
+    "y": 9,
+    "results": {
+      "LPC": 63.6,
+      "CPC": 27.1,
+      "NDP": 7.1,
+      "GPC": 1.1,
+      "PPC": 0.8,
+      "OTHER": 0.3
+    },
+    "province": "ON"
+  },
+  "35083": {
+    "name": "Oxford",
+    "x": 7,
+    "y": 18,
+    "results": {
+      "CPC": 53.4,
+      "LPC": 38.2,
+      "NDP": 4.3,
+      "OTHER": 0.2,
+      "GPC": 1.3,
+      "PPC": 0.9
+    },
+    "province": "ON"
+  },
+  "35084": {
+    "name": "Parry Sound-Muskoka",
+    "x": 20,
+    "y": 9,
+    "results": {
+      "CPC": 52.2,
+      "LPC": 42.6,
+      "NDP": 3.6,
+      "PPC": 1.6
+    },
+    "province": "ON"
+  },
+  "35085": {
+    "name": "Perth-Wellington",
+    "x": 12,
+    "y": 13,
+    "results": {
+      "CPC": 53,
+      "LPC": 40.8,
+      "NDP": 4.5,
+      "PPC": 1.7
+    },
+    "province": "ON"
+  },
+  "35086": {
+    "name": "Peterborough",
+    "x": 25,
+    "y": 12,
+    "results": {
+      "LPC": 54.3,
+      "CPC": 41,
+      "NDP": 3,
+      "GPC": 0.8,
+      "PPC": 0.3,
+      "OTHER": 0.2
+    },
+    "province": "ON"
+  },
+  "35087": {
+    "name": "Pickering-Brooklin",
+    "x": 22,
+    "y": 10,
+    "results": {
+      "LPC": 54.2,
+      "CPC": 41.2,
+      "NDP": 2.6,
+      "PPC": 0.9,
+      "GPC": 0.8,
+      "OTHER": 0.5
+    },
+    "province": "ON"
+  },
+  "35088": {
+    "name": "Prescott-Russell-Cumberland",
+    "x": 26,
+    "y": 9,
+    "results": {
+      "LPC": 54.8,
+      "CPC": 40.3,
+      "NDP": 2.4,
+      "GPC": 1.1,
+      "PPC": 1,
+      "OTHER": 0.3
+    },
+    "province": "ON"
+  },
+  "35089": {
+    "name": "Richmond Hill South",
+    "x": 18,
+    "y": 11,
+    "results": {
+      "CPC": 52.3,
+      "LPC": 44.4,
+      "NDP": 1.8,
+      "GPC": 0.8,
+      "PPC": 0.4,
+      "OTHER": 0.1
+    },
+    "province": "ON"
+  },
+  "35090": {
+    "name": "Sarnia-Lambton-Bkejwanong",
+    "x": 8,
+    "y": 15,
+    "results": {
+      "CPC": 53.1,
+      "LPC": 37.9,
+      "NDP": 5.4,
+      "PPC": 1.5,
+      "OTHER": 0.3
+    },
+    "province": "ON"
+  },
+  "35091": {
+    "name": "Sault Ste. Marie-Algoma",
+    "x": 17,
+    "y": 9,
+    "results": {
+      "LPC": 47.4,
+      "CPC": 44.7,
+      "NDP": 6.6,
+      "GPC": 0.8,
+      "OTHER": 0.5
+    },
+    "province": "ON"
+  },
+  "35092": {
+    "name": "Scarborough-Agincourt",
+    "x": 20,
+    "y": 12,
+    "results": {
+      "LPC": 54.3,
+      "CPC": 42.8,
+      "NDP": 2.9
+    },
+    "province": "ON"
+  },
+  "35093": {
+    "name": "Scarborough Centre-Don Valley East",
+    "x": 19,
+    "y": 13,
+    "results": {
+      "LPC": 57.3,
+      "CPC": 38.1,
+      "NDP": 3.3,
+      "PPC": 1.4
+    },
+    "province": "ON"
+  },
+  "35094": {
+    "name": "Scarborough-Guildwood-Rouge Park",
+    "x": 22,
+    "y": 12,
+    "results": {
+      "LPC": 64,
+      "CPC": 31.7,
+      "NDP": 3.2,
+      "GPC": 1.1
+    },
+    "province": "ON"
+  },
+  "35095": {
+    "name": "Scarborough North",
+    "x": 21,
+    "y": 12,
+    "results": {
+      "LPC": 63,
+      "CPC": 33.1,
+      "NDP": 3.9
+    },
+    "province": "ON"
+  },
+  "35096": {
+    "name": "Scarborough Southwest",
+    "x": 20,
+    "y": 14,
+    "results": {
+      "LPC": 61.5,
+      "CPC": 30.6,
+      "NDP": 5,
+      "GPC": 1.4,
+      "PPC": 1,
+      "OTHER": 0.2
+    },
+    "province": "ON"
+  },
+  "35097": {
+    "name": "Scarborough-Woburn",
+    "x": 20,
+    "y": 13,
+    "results": {
+      "LPC": 60.4,
+      "CPC": 34.1,
+      "NDP": 3.5,
+      "GPC": 1.2,
+      "OTHER": 0.4
+    },
+    "province": "ON"
+  },
+  "35098": {
+    "name": "Simcoe-Grey",
+    "x": 15,
+    "y": 10,
+    "results": {
+      "CPC": 52.1,
+      "LPC": 43.4,
+      "NDP": 2.3,
+      "GPC": 1.5,
+      "PPC": 0.8
+    },
+    "province": "ON"
+  },
+  "35099": {
+    "name": "Simcoe North",
+    "x": 21,
+    "y": 9,
+    "results": {
+      "CPC": 48.4,
+      "LPC": 44.7,
+      "NDP": 3.8,
+      "GPC": 1.9,
+      "PPC": 1,
+      "OTHER": 0.3
+    },
+    "province": "ON"
+  },
+  "35100": {
+    "name": "Spadina-Harbourfront",
+    "x": 18,
+    "y": 15,
+    "results": {
+      "LPC": 60.1,
+      "CPC": 30.7,
+      "NDP": 7.8,
+      "GPC": 0.8,
+      "PPC": 0.4,
+      "OTHER": 0.1
+    },
+    "province": "ON"
+  },
+  "35101": {
+    "name": "St. Catharines",
+    "x": 15,
+    "y": 17,
+    "results": {
+      "LPC": 52,
+      "CPC": 40.4,
+      "NDP": 6,
+      "PPC": 0.8,
+      "OTHER": 0.3
+    },
+    "province": "ON"
+  },
+  "35102": {
+    "name": "Stormont-Dundas-Glengarry",
+    "x": 26,
+    "y": 10,
+    "results": {
+      "CPC": 56.3,
+      "LPC": 39.8,
+      "NDP": 2.5,
+      "GPC": 1,
+      "OTHER": 0.4
+    },
+    "province": "ON"
+  },
+  "35103": {
+    "name": "Sudbury",
+    "x": 17,
+    "y": 8,
+    "results": {
+      "LPC": 51.9,
+      "CPC": 39.2,
+      "NDP": 7.7,
+      "PPC": 1.3
+    },
+    "province": "ON"
+  },
+  "35104": {
+    "name": "Sudbury East-Manitoulin-Nickel Belt",
+    "x": 18,
+    "y": 8,
+    "results": {
+      "CPC": 48.3,
+      "LPC": 41.6,
+      "NDP": 8,
+      "PPC": 0.8,
+      "GPC": 0.8,
+      "OTHER": 0.5
+    },
+    "province": "ON"
+  },
+  "35105": {
+    "name": "Taiaiako'n-Parkdale-High Park",
+    "x": 16,
+    "y": 15,
+    "results": {
+      "LPC": 55.8,
+      "NDP": 23,
+      "CPC": 19.4,
+      "GPC": 1.1,
+      "OTHER": 0.1
+    },
+    "province": "ON"
+  },
+  "35106": {
+    "name": "Thornhill",
+    "x": 17,
+    "y": 11,
+    "results": {
+      "CPC": 66.4,
+      "LPC": 31.2,
+      "NDP": 1.2,
+      "PPC": 0.7,
+      "GPC": 0.5
+    },
+    "province": "ON"
+  },
+  "35107": {
+    "name": "Thunder Bay-Rainy River",
+    "x": 16,
+    "y": 9,
+    "results": {
+      "LPC": 48.5,
+      "CPC": 42.9,
+      "NDP": 6.8,
+      "PPC": 1,
+      "GPC": 0.8
+    },
+    "province": "ON"
+  },
+  "35108": {
+    "name": "Thunder Bay-Superior North",
+    "x": 16,
+    "y": 8,
+    "results": {
+      "LPC": 55.2,
+      "CPC": 35.7,
+      "NDP": 7.1,
+      "PPC": 1,
+      "GPC": 0.9
+    },
+    "province": "ON"
+  },
+  "35109": {
+    "name": "Toronto Centre",
+    "x": 19,
+    "y": 15,
+    "results": {
+      "LPC": 64.3,
+      "CPC": 20.9,
+      "NDP": 12.5,
+      "GPC": 1.1,
+      "PPC": 0.4,
+      "OTHER": 0.2
+    },
+    "province": "ON"
+  },
+  "35110": {
+    "name": "Toronto-Danforth",
+    "x": 18,
+    "y": 14,
+    "results": {
+      "LPC": 66.6,
+      "CPC": 19,
+      "NDP": 13,
+      "GPC": 1.1,
+      "OTHER": 0.4
+    },
+    "province": "ON"
+  },
+  "35111": {
+    "name": "Toronto-St. Paul's",
+    "x": 17,
+    "y": 14,
+    "results": {
+      "LPC": 61.9,
+      "CPC": 33.1,
+      "NDP": 3.5,
+      "GPC": 0.8,
+      "PPC": 0.5,
+      "OTHER": 0.1
+    },
+    "province": "ON"
+  },
+  "35112": {
+    "name": "University-Rosedale",
+    "x": 17,
+    "y": 15,
+    "results": {
+      "LPC": 64,
+      "CPC": 23.5,
+      "NDP": 9.9,
+      "GPC": 1.7,
+      "OTHER": 0.2
+    },
+    "province": "ON"
+  },
+  "35113": {
+    "name": "Vaughan-Woodbridge",
+    "x": 15,
+    "y": 11,
+    "results": {
+      "CPC": 60,
+      "LPC": 38,
+      "NDP": 1.3,
+      "PPC": 0.6
+    },
+    "province": "ON"
+  },
+  "35114": {
+    "name": "Waterloo",
+    "x": 10,
+    "y": 14,
+    "results": {
+      "LPC": 59.5,
+      "CPC": 32.6,
+      "NDP": 4.1,
+      "GPC": 2.5,
+      "PPC": 0.6,
+      "OTHER": 0.1
+    },
+    "province": "ON"
+  },
+  "35115": {
+    "name": "Wellington-Halton Hills North",
+    "x": 12,
+    "y": 14,
+    "results": {
+      "CPC": 50.6,
+      "LPC": 44.4,
+      "GPC": 2.1,
+      "NDP": 2,
+      "PPC": 0.8
+    },
+    "province": "ON"
+  },
+  "35116": {
+    "name": "Whitby",
+    "x": 23,
+    "y": 12,
+    "results": {
+      "LPC": 52.7,
+      "CPC": 43.8,
+      "NDP": 2.4,
+      "GPC": 0.7,
+      "OTHER": 0.3
+    },
+    "province": "ON"
+  },
+  "35117": {
+    "name": "Willowdale",
+    "x": 18,
+    "y": 12,
+    "results": {
+      "LPC": 53.4,
+      "CPC": 44,
+      "NDP": 2.6
+    },
+    "province": "ON"
+  },
+  "35118": {
+    "name": "Windsor-Tecumseh-Lakeshore",
+    "x": 8,
+    "y": 17,
+    "results": {
+      "CPC": 45.8,
+      "LPC": 45.7,
+      "NDP": 6,
+      "PPC": 1.2,
+      "GPC": 0.7,
+      "OTHER": 0.3
+    },
+    "province": "ON"
+  },
+  "35119": {
+    "name": "Windsor West",
+    "x": 7,
+    "y": 17,
+    "results": {
+      "CPC": 39,
+      "LPC": 30.9,
+      "NDP": 27.8,
+      "PPC": 1,
+      "GPC": 0.7,
+      "OTHER": 0.2
+    },
+    "province": "ON"
+  },
+  "35120": {
+    "name": "York Centre",
+    "x": 17,
+    "y": 12,
+    "results": {
+      "CPC": 54.8,
+      "LPC": 42.7,
+      "NDP": 2.5
+    },
+    "province": "ON"
+  },
+  "35121": {
+    "name": "York-Durham",
+    "x": 18,
+    "y": 9,
+    "results": {
+      "CPC": 55.6,
+      "LPC": 39.6,
+      "NDP": 2.5,
+      "PPC": 1.2,
+      "GPC": 1.1
+    },
+    "province": "ON"
+  },
+  "35122": {
+    "name": "York South-Weston-Etobicoke",
+    "x": 16,
+    "y": 13,
+    "results": {
+      "LPC": 55.3,
+      "CPC": 39.8,
+      "NDP": 4.9
+    },
+    "province": "ON"
+  },
+  "46001": {
+    "name": "Brandon-Souris",
+    "x": 13,
+    "y": 9,
+    "results": {
+      "CPC": 62.2,
+      "LPC": 23.4,
+      "NDP": 14.4
+    },
+    "province": "MB"
+  },
+  "46002": {
+    "name": "Churchill-Keewatinook Aski",
+    "x": 15,
+    "y": 5,
+    "results": {
+      "LPC": 45.5,
+      "NDP": 28.7,
+      "CPC": 24.1,
+      "PPC": 1.7
+    },
+    "province": "MB"
+  },
+  "46003": {
+    "name": "Elmwood-Transcona",
+    "x": 15,
+    "y": 6,
+    "results": {
+      "CPC": 41.6,
+      "NDP": 34.5,
+      "LPC": 22.4,
+      "PPC": 0.8,
+      "GPC": 0.7
+    },
+    "province": "MB"
+  },
+  "46004": {
+    "name": "Kildonan-St. Paul",
+    "x": 14,
+    "y": 6,
+    "results": {
+      "CPC": 47.5,
+      "LPC": 44.7,
+      "NDP": 7,
+      "PPC": 0.9
+    },
+    "province": "MB"
+  },
+  "46005": {
+    "name": "Portage-Lisgar",
+    "x": 14,
+    "y": 9,
+    "results": {
+      "CPC": 69.4,
+      "LPC": 22.8,
+      "NDP": 4.4,
+      "PPC": 2.1,
+      "GPC": 1.3
+    },
+    "province": "MB"
+  },
+  "46006": {
+    "name": "Provencher",
+    "x": 15,
+    "y": 9,
+    "results": {
+      "CPC": 66.3,
+      "LPC": 25.9,
+      "NDP": 4.6,
+      "PPC": 1.8,
+      "GPC": 1.4
+    },
+    "province": "MB"
+  },
+  "46007": {
+    "name": "Riding Mountain",
+    "x": 13,
+    "y": 8,
+    "results": {
+      "CPC": 67.8,
+      "LPC": 22.2,
+      "NDP": 7.3,
+      "PPC": 1.3,
+      "GPC": 1.3
+    },
+    "province": "MB"
+  },
+  "46008": {
+    "name": "St. Boniface-St. Vital",
+    "x": 15,
+    "y": 7,
+    "results": {
+      "LPC": 59.8,
+      "CPC": 32.3,
+      "NDP": 6.9,
+      "PPC": 1
+    },
+    "province": "MB"
+  },
+  "46009": {
+    "name": "Selkirk-Interlake-Eastman",
+    "x": 14,
+    "y": 5,
+    "results": {
+      "CPC": 60.2,
+      "LPC": 30.4,
+      "NDP": 6.5,
+      "GPC": 1.3,
+      "PPC": 0.9,
+      "OTHER": 0.7
+    },
+    "province": "MB"
+  },
+  "46010": {
+    "name": "Winnipeg Centre",
+    "x": 14,
+    "y": 7,
+    "results": {
+      "NDP": 39.4,
+      "LPC": 35.4,
+      "CPC": 22.3,
+      "GPC": 1.1,
+      "PPC": 1.1,
+      "OTHER": 0.6
+    },
+    "province": "MB"
+  },
+  "46011": {
+    "name": "Winnipeg North",
+    "x": 13,
+    "y": 6,
+    "results": {
+      "LPC": 57.9,
+      "CPC": 34.4,
+      "NDP": 6,
+      "PPC": 0.8,
+      "GPC": 0.6,
+      "OTHER": 0.3
+    },
+    "province": "MB"
+  },
+  "46012": {
+    "name": "Winnipeg South",
+    "x": 15,
+    "y": 8,
+    "results": {
+      "LPC": 59,
+      "CPC": 35.1,
+      "NDP": 4.6,
+      "PPC": 0.8,
+      "GPC": 0.5
+    },
+    "province": "MB"
+  },
+  "46013": {
+    "name": "Winnipeg South Centre",
+    "x": 14,
+    "y": 8,
+    "results": {
+      "LPC": 63.6,
+      "CPC": 27.7,
+      "NDP": 6.5,
+      "GPC": 0.8,
+      "OTHER": 0.2,
+      "PPC": 0.5
+    },
+    "province": "MB"
+  },
+  "46014": {
+    "name": "Winnipeg West",
+    "x": 13,
+    "y": 7,
+    "results": {
+      "LPC": 54.5,
+      "CPC": 40.8,
+      "NDP": 4,
+      "GPC": 0.8
+    },
+    "province": "MB"
+  },
+  "47001": {
+    "name": "Battlefords-Lloydminster-Meadow Lake",
+    "x": 10,
+    "y": 7,
+    "results": {
+      "CPC": 75.8,
+      "LPC": 18.7,
+      "NDP": 4.8,
+      "OTHER": 0.7
+    },
+    "province": "SK"
+  },
+  "47002": {
+    "name": "Carlton Trail-Eagle Creek",
+    "x": 11,
+    "y": 7,
+    "results": {
+      "CPC": 77.4,
+      "LPC": 17,
+      "NDP": 5.6
+    },
+    "province": "SK"
+  },
+  "47003": {
+    "name": "Desnethé-Missinippi-Churchill River",
+    "x": 10,
+    "y": 5,
+    "results": {
+      "LPC": 65.1,
+      "CPC": 25.5,
+      "NDP": 9.4
+    },
+    "province": "SK"
+  },
+  "47004": {
+    "name": "Moose Jaw-Lake Centre-Lanigan",
+    "x": 11,
+    "y": 9,
+    "results": {
+      "CPC": 71.9,
+      "LPC": 16.7,
+      "NDP": 7.5,
+      "PPC": 3,
+      "GPC": 0.9
+    },
+    "province": "SK"
+  },
+  "47005": {
+    "name": "Prince Albert",
+    "x": 11,
+    "y": 5,
+    "results": {
+      "CPC": 71.5,
+      "LPC": 19.2,
+      "NDP": 9.3
+    },
+    "province": "SK"
+  },
+  "47006": {
+    "name": "Regina-Lewvan",
+    "x": 10,
+    "y": 8,
+    "results": {
+      "CPC": 50,
+      "LPC": 43,
+      "NDP": 5.9,
+      "GPC": 0.6,
+      "PPC": 0.6
+    },
+    "province": "SK"
+  },
+  "47007": {
+    "name": "Regina-Qu'Appelle",
+    "x": 12,
+    "y": 8,
+    "results": {
+      "CPC": 64,
+      "LPC": 27,
+      "NDP": 8,
+      "PPC": 1
+    },
+    "province": "SK"
+  },
+  "47008": {
+    "name": "Regina-Wascana",
+    "x": 11,
+    "y": 8,
+    "results": {
+      "CPC": 50.1,
+      "LPC": 43.7,
+      "NDP": 4.9,
+      "PPC": 0.7,
+      "GPC": 0.7
+    },
+    "province": "SK"
+  },
+  "47009": {
+    "name": "Saskatoon South",
+    "x": 12,
+    "y": 6,
+    "results": {
+      "CPC": 49.3,
+      "LPC": 40.4,
+      "NDP": 9.1,
+      "GPC": 0.6,
+      "PPC": 0.6
+    },
+    "province": "SK"
+  },
+  "47010": {
+    "name": "Saskatoon-University",
+    "x": 11,
+    "y": 6,
+    "results": {
+      "CPC": 48.9,
+      "LPC": 41.4,
+      "NDP": 8.5,
+      "PPC": 0.7,
+      "GPC": 0.6
+    },
+    "province": "SK"
+  },
+  "47011": {
+    "name": "Saskatoon West",
+    "x": 10,
+    "y": 6,
+    "results": {
+      "CPC": 52.7,
+      "LPC": 27.2,
+      "NDP": 19.1,
+      "GPC": 1
+    },
+    "province": "SK"
+  },
+  "47012": {
+    "name": "Souris-Moose Mountain",
+    "x": 12,
+    "y": 9,
+    "results": {
+      "CPC": 84,
+      "LPC": 9.8,
+      "NDP": 4.6,
+      "OTHER": 0.4,
+      "GPC": 0.6
+    },
+    "province": "SK"
+  },
+  "47013": {
+    "name": "Swift Current-Grasslands-Kindersley",
+    "x": 10,
+    "y": 9,
+    "results": {
+      "CPC": 82,
+      "LPC": 11.2,
+      "NDP": 5.7,
+      "OTHER": 1.1
+    },
+    "province": "SK"
+  },
+  "47014": {
+    "name": "Yorkton-Melville",
+    "x": 12,
+    "y": 7,
+    "results": {
+      "CPC": 77.5,
+      "LPC": 14.4,
+      "NDP": 5.5,
+      "GPC": 1.9,
+      "OTHER": 0.6
+    },
+    "province": "SK"
+  },
+  "48001": {
+    "name": "Airdrie-Cochrane",
+    "x": 6,
+    "y": 4,
+    "results": {
+      "CPC": 71.2,
+      "LPC": 23.7,
+      "NDP": 3.7,
+      "OTHER": 0.5
+    },
+    "province": "AB"
+  },
+  "48002": {
+    "name": "Battle River-Crowfoot",
+    "x": 9,
+    "y": 3,
+    "results": {
+      "CPC": 82.8,
+      "LPC": 11.7,
+      "NDP": 3.2,
+      "PPC": 1.6,
+      "GPC": 0.7
+    },
+    "province": "AB"
+  },
+  "48003": {
+    "name": "Bow River",
+    "x": 9,
+    "y": 7,
+    "results": {
+      "CPC": 78.9,
+      "LPC": 16.9,
+      "NDP": 3,
+      "OTHER": 0.5
+    },
+    "province": "AB"
+  },
+  "48004": {
+    "name": "Calgary Centre",
+    "x": 8,
+    "y": 6,
+    "results": {
+      "CPC": 50.2,
+      "LPC": 45.8,
+      "NDP": 2.6,
+      "PPC": 0.6,
+      "GPC": 0.6,
+      "OTHER": 0.2
+    },
+    "province": "AB"
+  },
+  "48005": {
+    "name": "Calgary Confederation",
+    "x": 8,
+    "y": 5,
+    "results": {
+      "LPC": 48.1,
+      "CPC": 46.3,
+      "NDP": 4.1,
+      "GPC": 0.6,
+      "PPC": 0.4,
+      "OTHER": 0.2
+    },
+    "province": "AB"
+  },
+  "48006": {
+    "name": "Calgary Crowfoot",
+    "x": 7,
+    "y": 5,
+    "results": {
+      "CPC": 58.8,
+      "LPC": 37.4,
+      "NDP": 2.6,
+      "PPC": 0.5,
+      "GPC": 0.5,
+      "OTHER": 0.2
+    },
+    "province": "AB"
+  },
+  "48007": {
+    "name": "Calgary East",
+    "x": 9,
+    "y": 5,
+    "results": {
+      "CPC": 60.5,
+      "LPC": 31.8,
+      "NDP": 3.9,
+      "PPC": 1.7,
+      "GPC": 1.2,
+      "OTHER": 0.3
+    },
+    "province": "AB"
+  },
+  "48008": {
+    "name": "Calgary Heritage",
+    "x": 7,
+    "y": 7,
+    "results": {
+      "CPC": 61.4,
+      "LPC": 34.6,
+      "NDP": 2.5,
+      "GPC": 0.7,
+      "OTHER": 0.4
+    },
+    "province": "AB"
+  },
+  "48009": {
+    "name": "Calgary McKnight",
+    "x": 10,
+    "y": 4,
+    "results": {
+      "CPC": 49.1,
+      "LPC": 46,
+      "NDP": 2.8,
+      "PPC": 0.8,
+      "GPC": 0.6,
+      "OTHER": 0.3
+    },
+    "province": "AB"
+  },
+  "48010": {
+    "name": "Calgary Midnapore",
+    "x": 8,
+    "y": 7,
+    "results": {
+      "CPC": 65.5,
+      "LPC": 29.9,
+      "NDP": 3.1,
+      "PPC": 0.8,
+      "GPC": 0.7
+    },
+    "province": "AB"
+  },
+  "48011": {
+    "name": "Calgary Nose Hill",
+    "x": 8,
+    "y": 4,
+    "results": {
+      "CPC": 59.4,
+      "LPC": 36.2,
+      "NDP": 3.2,
+      "GPC": 0.7,
+      "OTHER": 0.2
+    },
+    "province": "AB"
+  },
+  "48012": {
+    "name": "Calgary Shepard",
+    "x": 9,
+    "y": 6,
+    "results": {
+      "CPC": 68,
+      "LPC": 28.2,
+      "NDP": 2.7,
+      "PPC": 0.6,
+      "GPC": 0.5
+    },
+    "province": "AB"
+  },
+  "48013": {
+    "name": "Calgary Signal Hill",
+    "x": 7,
+    "y": 6,
+    "results": {
+      "CPC": 60.1,
+      "LPC": 36.4,
+      "NDP": 2.4,
+      "PPC": 0.7,
+      "OTHER": 0.4
+    },
+    "province": "AB"
+  },
+  "48014": {
+    "name": "Calgary Skyview",
+    "x": 9,
+    "y": 4,
+    "results": {
+      "CPC": 55.4,
+      "LPC": 37.6,
+      "NDP": 2.7,
+      "OTHER": 1.1
+    },
+    "province": "AB"
+  },
+  "48015": {
+    "name": "Edmonton Centre",
+    "x": 6,
+    "y": 2,
+    "results": {
+      "LPC": 44.3,
+      "CPC": 37.9,
+      "NDP": 15.5,
+      "PPC": 0.9,
+      "OTHER": 0.1
+    },
+    "province": "AB"
+  },
+  "48016": {
+    "name": "Edmonton Gateway",
+    "x": 7,
+    "y": 1,
+    "results": {
+      "CPC": 50.6,
+      "LPC": 37.3,
+      "NDP": 4.9,
+      "OTHER": 1.6,
+      "PPC": 0.9
+    },
+    "province": "AB"
+  },
+  "48017": {
+    "name": "Edmonton Griesbach",
+    "x": 8,
+    "y": 1,
+    "results": {
+      "CPC": 45.5,
+      "NDP": 34.1,
+      "LPC": 18.3,
+      "PPC": 0.6,
+      "GPC": 0.6,
+      "OTHER": 0.1
+    },
+    "province": "AB"
+  },
+  "48018": {
+    "name": "Edmonton Manning",
+    "x": 9,
+    "y": 1,
+    "results": {
+      "CPC": 53.1,
+      "LPC": 35.3,
+      "NDP": 9.9,
+      "PPC": 1.7
+    },
+    "province": "AB"
+  },
+  "48019": {
+    "name": "Edmonton Northwest",
+    "x": 6,
+    "y": 1,
+    "results": {
+      "CPC": 53.4,
+      "LPC": 38.3,
+      "NDP": 6.6,
+      "PPC": 1.1,
+      "GPC": 0.6
+    },
+    "province": "AB"
+  },
+  "48020": {
+    "name": "Edmonton Riverbend",
+    "x": 5,
+    "y": 3,
+    "results": {
+      "CPC": 50.2,
+      "LPC": 44.8,
+      "NDP": 4.2,
+      "PPC": 0.7
+    },
+    "province": "AB"
+  },
+  "48021": {
+    "name": "Edmonton Southeast",
+    "x": 6,
+    "y": 3,
+    "results": {
+      "CPC": 52.9,
+      "LPC": 38.8,
+      "NDP": 5.3,
+      "PPC": 1.8,
+      "OTHER": 0.6
+    },
+    "province": "AB"
+  },
+  "48022": {
+    "name": "Edmonton Strathcona",
+    "x": 7,
+    "y": 3,
+    "results": {
+      "NDP": 47,
+      "CPC": 33.1,
+      "LPC": 17.9,
+      "PPC": 0.6,
+      "GPC": 0.6,
+      "OTHER": 0.3
+    },
+    "province": "AB"
+  },
+  "48023": {
+    "name": "Edmonton West",
+    "x": 5,
+    "y": 2,
+    "results": {
+      "CPC": 52.9,
+      "LPC": 40.7,
+      "NDP": 5.4,
+      "PPC": 0.9,
+      "OTHER": 0.2
+    },
+    "province": "AB"
+  },
+  "48024": {
+    "name": "Foothills",
+    "x": 7,
+    "y": 8,
+    "results": {
+      "CPC": 76.3,
+      "LPC": 19.1,
+      "NDP": 2.7,
+      "PPC": 1.1,
+      "GPC": 0.8
+    },
+    "province": "AB"
+  },
+  "48025": {
+    "name": "Fort McMurray-Cold Lake",
+    "x": 9,
+    "y": 2,
+    "results": {
+      "CPC": 80.2,
+      "LPC": 14.5,
+      "NDP": 2.7,
+      "PPC": 1.8,
+      "GPC": 0.6,
+      "OTHER": 0.2
+    },
+    "province": "AB"
+  },
+  "48026": {
+    "name": "Grande Prairie",
+    "x": 10,
+    "y": 3,
+    "results": {
+      "CPC": 81.7,
+      "LPC": 11.8,
+      "NDP": 4.2,
+      "PPC": 1.4,
+      "OTHER": 0.4
+    },
+    "province": "AB"
+  },
+  "48027": {
+    "name": "Lakeland",
+    "x": 8,
+    "y": 3,
+    "results": {
+      "CPC": 81,
+      "LPC": 12.2,
+      "NDP": 3.8,
+      "PPC": 1.7,
+      "GPC": 0.7,
+      "OTHER": 0.6
+    },
+    "province": "AB"
+  },
+  "48028": {
+    "name": "Leduc-Wetaskiwin",
+    "x": 7,
+    "y": 4,
+    "results": {
+      "CPC": 74.7,
+      "LPC": 17.4,
+      "NDP": 6.1,
+      "PPC": 1.1,
+      "OTHER": 0.2
+    },
+    "province": "AB"
+  },
+  "48029": {
+    "name": "Lethbridge",
+    "x": 8,
+    "y": 8,
+    "results": {
+      "CPC": 61.1,
+      "LPC": 32.7,
+      "NDP": 3.6,
+      "OTHER": 1.2,
+      "PPC": 0.7,
+      "GPC": 0.7
+    },
+    "province": "AB"
+  },
+  "48030": {
+    "name": "Medicine Hat-Cardston-Warner",
+    "x": 9,
+    "y": 8,
+    "results": {
+      "CPC": 76.7,
+      "LPC": 17.7,
+      "NDP": 4.8,
+      "GPC": 0.8
+    },
+    "province": "AB"
+  },
+  "48031": {
+    "name": "Parkland",
+    "x": 5,
+    "y": 4,
+    "results": {
+      "CPC": 75.2,
+      "LPC": 17.8,
+      "NDP": 4.1,
+      "PPC": 1.5,
+      "GPC": 0.6,
+      "OTHER": 0.3
+    },
+    "province": "AB"
+  },
+  "48032": {
+    "name": "Peace River-Westlock",
+    "x": 8,
+    "y": 2,
+    "results": {
+      "CPC": 77.1,
+      "LPC": 11.8,
+      "OTHER": 5.7,
+      "NDP": 5.5
+    },
+    "province": "AB"
+  },
+  "48033": {
+    "name": "Ponoka-Didsbury",
+    "x": 6,
+    "y": 6,
+    "results": {
+      "CPC": 81.8,
+      "NDP": 10.8,
+      "OTHER": 2.4,
+      "PPC": 1.9
+    },
+    "province": "AB"
+  },
+  "48034": {
+    "name": "Red Deer",
+    "x": 6,
+    "y": 5,
+    "results": {
+      "CPC": 71.6,
+      "LPC": 21.9,
+      "NDP": 3.8,
+      "PPC": 1.3,
+      "GPC": 1,
+      "OTHER": 0.4
+    },
+    "province": "AB"
+  },
+  "48035": {
+    "name": "Sherwood Park-Fort Saskatchewan",
+    "x": 7,
+    "y": 2,
+    "results": {
+      "CPC": 66.3,
+      "LPC": 27.2,
+      "NDP": 5.1,
+      "PPC": 0.6,
+      "GPC": 0.5,
+      "OTHER": 0.3
+    },
+    "province": "AB"
+  },
+  "48036": {
+    "name": "St. Albert-Sturgeon River",
+    "x": 5,
+    "y": 1,
+    "results": {
+      "CPC": 63.9,
+      "LPC": 29.9,
+      "NDP": 4.8,
+      "PPC": 1.1,
+      "OTHER": 0.3
+    },
+    "province": "AB"
+  },
+  "48037": {
+    "name": "Yellowhead",
+    "x": 5,
+    "y": 5,
+    "results": {
+      "CPC": 69.1,
+      "LPC": 25.2,
+      "NDP": 4,
+      "PPC": 1.4,
+      "OTHER": 0.4
+    },
+    "province": "AB"
+  },
+  "59001": {
+    "name": "Abbotsford-South Langley",
+    "x": 4,
+    "y": 7,
+    "results": {
+      "CPC": 43.1,
+      "LPC": 33.9,
+      "OTHER": 17.4,
+      "NDP": 3.8,
+      "GPC": 1,
+      "PPC": 0.8
+    },
+    "province": "BC"
+  },
+  "59002": {
+    "name": "Burnaby Central",
+    "x": 3,
+    "y": 3,
+    "results": {
+      "LPC": 42.2,
+      "CPC": 38.6,
+      "NDP": 18.2,
+      "PPC": 1
+    },
+    "province": "BC"
+  },
+  "59003": {
+    "name": "Burnaby North-Seymour",
+    "x": 3,
+    "y": 2,
+    "results": {
+      "LPC": 59.1,
+      "CPC": 33.9,
+      "NDP": 6.4,
+      "PPC": 0.6
+    },
+    "province": "BC"
+  },
+  "59004": {
+    "name": "Cariboo-Prince George",
+    "x": 4,
+    "y": 2,
+    "results": {
+      "CPC": 60.3,
+      "LPC": 30.4,
+      "NDP": 6.2,
+      "GPC": 1.8,
+      "PPC": 0.7,
+      "OTHER": 0.3
+    },
+    "province": "BC"
+  },
+  "59005": {
+    "name": "Chilliwack-Hope",
+    "x": 4,
+    "y": 8,
+    "results": {
+      "CPC": 54.8,
+      "LPC": 35.4,
+      "NDP": 7.3,
+      "GPC": 1.6,
+      "PPC": 0.7,
+      "OTHER": 0.2
+    },
+    "province": "BC"
+  },
+  "59006": {
+    "name": "Cloverdale-Langley City",
+    "x": 3,
+    "y": 7,
+    "results": {
+      "CPC": 47.8,
+      "LPC": 46.4,
+      "NDP": 4.4,
+      "GPC": 0.9,
+      "PPC": 0.5
+    },
+    "province": "BC"
+  },
+  "59007": {
+    "name": "Columbia-Kootenay-Southern Rockies",
+    "x": 6,
+    "y": 7,
+    "results": {
+      "CPC": 50.4,
+      "LPC": 28.2,
+      "NDP": 18,
+      "GPC": 1.5,
+      "OTHER": 1.2,
+      "PPC": 0.7
+    },
+    "province": "BC"
+  },
+  "59008": {
+    "name": "Coquitlam-Port Coquitlam",
+    "x": 4,
+    "y": 4,
+    "results": {
+      "LPC": 47.4,
+      "CPC": 43,
+      "NDP": 7.4,
+      "OTHER": 1.4,
+      "GPC": 0.9
+    },
+    "province": "BC"
+  },
+  "59009": {
+    "name": "Courtenay-Alberni",
+    "x": 0,
+    "y": 7,
+    "results": {
+      "NDP": 39.6,
+      "CPC": 35.1,
+      "LPC": 22.7,
+      "GPC": 1.7,
+      "PPC": 0.5,
+      "OTHER": 0.1
+    },
+    "province": "BC"
+  },
+  "59010": {
+    "name": "Cowichan-Malahat-Langford",
+    "x": 0,
+    "y": 8,
+    "results": {
+      "CPC": 37.2,
+      "NDP": 32.6,
+      "LPC": 28.2,
+      "GPC": 2
+    },
+    "province": "BC"
+  },
+  "59011": {
+    "name": "Delta",
+    "x": 1,
+    "y": 6,
+    "results": {
+      "LPC": 51.8,
+      "CPC": 43.2,
+      "NDP": 4.4,
+      "PPC": 0.6
+    },
+    "province": "BC"
+  },
+  "59012": {
+    "name": "Esquimalt-Saanich-Sooke",
+    "x": 0,
+    "y": 9,
+    "results": {
+      "LPC": 49.3,
+      "CPC": 28.7,
+      "NDP": 18.6,
+      "GPC": 2.7,
+      "OTHER": 0.2
+    },
+    "province": "BC"
+  },
+  "59013": {
+    "name": "Fleetwood-Port Kells",
+    "x": 3,
+    "y": 6,
+    "results": {
+      "LPC": 47.9,
+      "CPC": 44.2,
+      "NDP": 5.9,
+      "PPC": 1,
+      "GPC": 0.9
+    },
+    "province": "BC"
+  },
+  "59014": {
+    "name": "Kamloops-Shuswap-Central Rockies",
+    "x": 4,
+    "y": 5,
+    "results": {
+      "CPC": 52.2,
+      "LPC": 39,
+      "NDP": 5.5,
+      "GPC": 2.4,
+      "PPC": 0.9
+    },
+    "province": "BC"
+  },
+  "59015": {
+    "name": "Kamloops-Thompson-Nicola",
+    "x": 3,
+    "y": 5,
+    "results": {
+      "CPC": 51.5,
+      "LPC": 40.2,
+      "NDP": 5.9,
+      "GPC": 1.5,
+      "PPC": 0.8
+    },
+    "province": "BC"
+  },
+  "59016": {
+    "name": "Kelowna",
+    "x": 5,
+    "y": 7,
+    "results": {
+      "LPC": 48.8,
+      "CPC": 46.9,
+      "NDP": 3.3,
+      "GPC": 1
+    },
+    "province": "BC"
+  },
+  "59017": {
+    "name": "Langley Township-Fraser Heights",
+    "x": 3,
+    "y": 8,
+    "results": {
+      "CPC": 51.4,
+      "LPC": 42.9,
+      "NDP": 4,
+      "GPC": 0.8,
+      "OTHER": 0.5,
+      "PPC": 0.5
+    },
+    "province": "BC"
+  },
+  "59018": {
+    "name": "Mission-Matsqui-Abbotsford",
+    "x": 4,
+    "y": 6,
+    "results": {
+      "CPC": 56.7,
+      "LPC": 36.6,
+      "NDP": 4.6,
+      "GPC": 1.2,
+      "PPC": 0.8
+    },
+    "province": "BC"
+  },
+  "59019": {
+    "name": "Nanaimo-Ladysmith",
+    "x": 1,
+    "y": 7,
+    "results": {
+      "CPC": 35.5,
+      "LPC": 27.8,
+      "NDP": 18.3,
+      "GPC": 18.1,
+      "PPC": 0.4
+    },
+    "province": "BC"
+  },
+  "59020": {
+    "name": "New Westminster-Burnaby-Maillardville",
+    "x": 1,
+    "y": 5,
+    "results": {
+      "LPC": 35.1,
+      "NDP": 31.5,
+      "CPC": 31.4,
+      "GPC": 1.2,
+      "OTHER": 0.7
+    },
+    "province": "BC"
+  },
+  "59021": {
+    "name": "North Island-Powell River",
+    "x": 0,
+    "y": 6,
+    "results": {
+      "CPC": 38.7,
+      "NDP": 32.6,
+      "LPC": 26.2,
+      "GPC": 1.9,
+      "PPC": 0.4,
+      "OTHER": 0.2
+    },
+    "province": "BC"
+  },
+  "59022": {
+    "name": "North Vancouver-Capilano",
+    "x": 2,
+    "y": 2,
+    "results": {
+      "LPC": 59.8,
+      "CPC": 33.7,
+      "NDP": 4.2,
+      "GPC": 1.7,
+      "PPC": 0.4,
+      "OTHER": 0.2
+    },
+    "province": "BC"
+  },
+  "59023": {
+    "name": "Okanagan Lake West-South Kelowna",
+    "x": 5,
+    "y": 8,
+    "results": {
+      "CPC": 50.9,
+      "LPC": 44.2,
+      "NDP": 3.4,
+      "GPC": 0.9,
+      "PPC": 0.5,
+      "OTHER": 0.1
+    },
+    "province": "BC"
+  },
+  "59024": {
+    "name": "Pitt Meadows-Maple Ridge",
+    "x": 4,
+    "y": 3,
+    "results": {
+      "CPC": 47.4,
+      "LPC": 45.6,
+      "NDP": 6.2,
+      "PPC": 0.5,
+      "OTHER": 0.3
+    },
+    "province": "BC"
+  },
+  "59025": {
+    "name": "Port Moody-Coquitlam",
+    "x": 2,
+    "y": 5,
+    "results": {
+      "LPC": 43.5,
+      "CPC": 40.4,
+      "NDP": 15,
+      "GPC": 0.8,
+      "OTHER": 0.2
+    },
+    "province": "BC"
+  },
+  "59026": {
+    "name": "Prince George-Peace River-Northern Rockies",
+    "x": 4,
+    "y": 1,
+    "results": {
+      "CPC": 71.1,
+      "LPC": 19.6,
+      "NDP": 6,
+      "GPC": 2.1,
+      "PPC": 1.2
+    },
+    "province": "BC"
+  },
+  "59027": {
+    "name": "Richmond Centre-Marpole",
+    "x": 0,
+    "y": 4,
+    "results": {
+      "CPC": 49.6,
+      "LPC": 44.7,
+      "NDP": 4.4,
+      "GPC": 0.9,
+      "PPC": 0.4
+    },
+    "province": "BC"
+  },
+  "59028": {
+    "name": "Richmond East-Steveston",
+    "x": 0,
+    "y": 5,
+    "results": {
+      "LPC": 48.4,
+      "CPC": 46.4,
+      "NDP": 4.2,
+      "GPC": 0.9
+    },
+    "province": "BC"
+  },
+  "59029": {
+    "name": "Saanich-Gulf Islands",
+    "x": 1,
+    "y": 8,
+    "results": {
+      "GPC": 39.1,
+      "LPC": 31.8,
+      "CPC": 25.1,
+      "NDP": 4
+    },
+    "province": "BC"
+  },
+  "59030": {
+    "name": "Similkameen-South Okanagan-West Kootenay",
+    "x": 6,
+    "y": 8,
+    "results": {
+      "CPC": 44.1,
+      "LPC": 37.3,
+      "NDP": 16.2,
+      "GPC": 1.5,
+      "PPC": 1
+    },
+    "province": "BC"
+  },
+  "59031": {
+    "name": "Skeena-Bulkley Valley",
+    "x": 3,
+    "y": 1,
+    "results": {
+      "CPC": 47.2,
+      "NDP": 39.3,
+      "LPC": 11,
+      "OTHER": 1.3,
+      "GPC": 1.2
+    },
+    "province": "BC"
+  },
+  "59032": {
+    "name": "South Surrey-White Rock",
+    "x": 2,
+    "y": 8,
+    "results": {
+      "LPC": 50.5,
+      "CPC": 45.7,
+      "NDP": 2.5,
+      "GPC": 1.3
+    },
+    "province": "BC"
+  },
+  "59033": {
+    "name": "Surrey Centre",
+    "x": 2,
+    "y": 6,
+    "results": {
+      "LPC": 48,
+      "CPC": 43.2,
+      "NDP": 6.8,
+      "GPC": 1,
+      "PPC": 0.6,
+      "OTHER": 0.4
+    },
+    "province": "BC"
+  },
+  "59034": {
+    "name": "Surrey Newton",
+    "x": 2,
+    "y": 7,
+    "results": {
+      "LPC": 49.5,
+      "CPC": 44,
+      "NDP": 6,
+      "OTHER": 0.5
+    },
+    "province": "BC"
+  },
+  "59035": {
+    "name": "Vancouver Centre",
+    "x": 1,
+    "y": 3,
+    "results": {
+      "LPC": 55.2,
+      "CPC": 30.3,
+      "NDP": 12.6,
+      "GPC": 1.4,
+      "PPC": 0.4,
+      "OTHER": 0.1
+    },
+    "province": "BC"
+  },
+  "59036": {
+    "name": "Vancouver East",
+    "x": 2,
+    "y": 3,
+    "results": {
+      "NDP": 43.6,
+      "LPC": 35.5,
+      "CPC": 17.8,
+      "GPC": 1.9,
+      "PPC": 0.6,
+      "OTHER": 0.6
+    },
+    "province": "BC"
+  },
+  "59037": {
+    "name": "Vancouver Fraserview-South Burnaby",
+    "x": 3,
+    "y": 4,
+    "results": {
+      "LPC": 52.3,
+      "CPC": 35.7,
+      "NDP": 9.8,
+      "GPC": 1.3,
+      "PPC": 0.9
+    },
+    "province": "BC"
+  },
+  "59038": {
+    "name": "Vancouver Granville",
+    "x": 1,
+    "y": 4,
+    "results": {
+      "LPC": 62.1,
+      "CPC": 28.8,
+      "NDP": 7.5,
+      "GPC": 1.6
+    },
+    "province": "BC"
+  },
+  "59039": {
+    "name": "Vancouver Kingsway",
+    "x": 2,
+    "y": 4,
+    "results": {
+      "NDP": 37.2,
+      "LPC": 36.6,
+      "CPC": 24.5,
+      "GPC": 1,
+      "PPC": 0.6
+    },
+    "province": "BC"
+  },
+  "59040": {
+    "name": "Vancouver Quadra",
+    "x": 0,
+    "y": 3,
+    "results": {
+      "LPC": 63.2,
+      "CPC": 30.4,
+      "NDP": 4.3,
+      "GPC": 1.8,
+      "PPC": 0.3
+    },
+    "province": "BC"
+  },
+  "59041": {
+    "name": "Vernon-Lake Country-Monashee",
+    "x": 5,
+    "y": 6,
+    "results": {
+      "CPC": 50.4,
+      "LPC": 42.8,
+      "NDP": 5.1,
+      "GPC": 1.6
+    },
+    "province": "BC"
+  },
+  "59042": {
+    "name": "Victoria",
+    "x": 1,
+    "y": 9,
+    "results": {
+      "LPC": 54.3,
+      "NDP": 24.9,
+      "CPC": 17,
+      "GPC": 3.1,
+      "PPC": 0.4,
+      "OTHER": 0.1
+    },
+    "province": "BC"
+  },
+  "59043": {
+    "name": "West Vancouver-Sunshine Coast-Sea to Sky Country",
+    "x": 1,
+    "y": 2,
+    "results": {
+      "LPC": 59.7,
+      "CPC": 33,
+      "GPC": 3.4,
+      "NDP": 3.2,
+      "PPC": 0.5,
+      "OTHER": 0.2
+    },
+    "province": "BC"
+  },
+  "60001": {
+    "name": "Yukon",
+    "x": 4,
+    "y": 0,
+    "results": {
+      "LPC": 53.1,
+      "CPC": 38.5,
+      "NDP": 6.3,
+      "GPC": 2.1
+    },
+    "province": "YT"
+  },
+  "61001": {
+    "name": "Northwest Territories",
+    "x": 5,
+    "y": 0,
+    "results": {
+      "LPC": 53.5,
+      "CPC": 33.3,
+      "NDP": 12.2,
+      "GPC": 1
+    },
+    "province": "NT"
+  },
+  "62001": {
+    "name": "Nunavut",
+    "x": 6,
+    "y": 0,
+    "results": {
+      "NDP": 37.3,
+      "LPC": 36.7,
+      "CPC": 26
+    },
+    "province": "NU"
+  }
+}

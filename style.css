@@ -1,0 +1,149 @@
+@font-face {
+    font-family: urbit;
+    src: url("./urbit.otf");
+}
+
+@import url('https://googleapis.com');
+
+* {
+    box-sizing: border-box;
+    font-family: urbit;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    background: #202020;
+}
+
+#grid {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: grid;
+    grid-template-columns: repeat(43, 80px);
+    grid-template-rows: repeat(19, 80px);
+    gap: 4px;
+    padding: 160px;
+    width: fit-content;
+}
+
+.riding {
+    position: relative;
+    width: 80px;
+    height: 80px;
+    overflow: hidden;
+}
+
+.results {
+    position: absolute;
+    inset: 0;
+    width: 80px;
+    height: 80px;
+}
+
+.results path {
+    shape-rendering: crispEdges;
+}
+
+.name {
+    position: relative;
+    width: 80px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+    padding: 4px;
+    text-align: center;
+    font-family: Roboto;
+    font-weight: bold;
+    font-size: 12px;
+    letter-spacing: -1px;
+    color: #fff;
+    text-shadow: 1px 1px 1px #000, -1px -1px 1px #000, 1px -1px 1px #000, -1px 1px 1px #000;
+    cursor: default;
+}
+
+#partyVotes {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 1120px;
+    left: 160px;
+    gap: 20px;
+    font-family: urbit;
+    font-size: 24px;
+}
+
+.party {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    color: #fff;
+}
+
+.partyColor {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 32px;
+}
+
+.partyInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    align-items: start;
+    justify-content: center;
+}
+
+.partyLeadership {
+    font-style: italic;
+}
+
+.partySeats {
+    font-style: italic;
+    font-weight: bold;
+}
+
+#pieCharts {
+    display: flex;
+    flex-direction: row;
+    position: absolute;
+    top: 1020px;
+    left: 640px;
+    gap: 40px;
+}
+
+#pieCharts>div {
+    width: 200px;
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    color: #fff;
+    font-family: urbit;
+    font-size: 24px;
+    font-weight: bold;
+    gap: 10px;
+    text-align: center;
+}
+
+#pieCharts svg {
+    width: 100%;
+    height: 100%;
+}
+
+#voteChart::before {
+    content: "Popular vote";
+    height: 40px;
+}
+
+#seatsChart::before {
+    content: "Seat distribution";
+    height: 40px;
+}
